@@ -1,4 +1,4 @@
-### Requirement priorization
+### Requirement priorization:
 1. **THE PriceWise system SHALL PROVIDE users WITH THE ABILITY TO register an account within 30 seconds.** **(M)**
 
 2. **THE PriceWise system SHALL PROVIDE users WITH THE ABILITY TO search for products by name within 2 seconds.** **(M)**
@@ -39,5 +39,5 @@
 
 20. **THE PriceWise system WON'T PROVIDE users WITH THE ABILITY TO purchase products directly through the application.** **(W)**
 
-### Vision Board
+### Vision Board:
 <img width="1920" height="1080" alt="vision board P1" src="https://github.com/user-attachments/assets/4794dda0-678a-4211-84d9-6d3440f027f8" />
