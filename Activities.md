@@ -27,3 +27,6 @@
 26. Delete supermarket review - C
 27. Delete other user's shopping list - S
 28. Show total list price - S
+
+### Vision Board
+<img width="1920" height="1080" alt="vision board P1" src="https://github.com/user-attachments/assets/4794dda0-678a-4211-84d9-6d3440f027f8" />
