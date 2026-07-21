@@ -13,9 +13,17 @@
 12. View product nutritional information (if available) - C
 13. Review products - C
 14. Review supermarkets - C
-15. Edit/Delete shopping lists - M
+15. Edit shopping lists - M
 16. Share shopping lists - S
-17. Save other users' shopping lists - S
-18. Create a shopping cart - M
+17. Save other user's shopping lists - S
+18. Create a shopping cart - W
 19. Select favorite products - S
 20. Calculate the best supermarket options for a shopping list based on prices - M
+21. Delete shopping lists - C
+22. Log in - C
+23. Log out - C
+24. Add Friend - W
+25. Delete  product review - C
+26. Delete supermarket review - C
+27. Delete other user's shopping list - S
+28. Show total list price - S
