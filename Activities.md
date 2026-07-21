@@ -1,32 +1,24 @@
 ### Requirement priorization
-1. User registration - C
-2. Create shopping lists - M
-3. Search for specific stores - S
-4. Search for products (by name) - M
-5. Calculate savings compared to the most expensive products - M
-6. Compare product prices across supermarkets - M
-7. View basic product information (price, name) - M
-8. Filter products by category - S
-9. Receive offer notifications - C
-10. Sort products by price (ascending/descending) - S
-11. Filter products by price range - S
-12. View product nutritional information (if available) - C
-13. Review products - C
-14. Review supermarkets - C
-15. Edit shopping lists - M
-16. Share shopping lists - S
-17. Save other user's shopping lists - S
-18. Create a shopping cart - W
-19. Select favorite products - S
-20. Calculate the best supermarket options for a shopping list based on prices - M
-21. Delete shopping lists - C
-22. Log in - C
-23. Log out - C
-24. Add Friend - W
-25. Delete  product review - C
-26. Delete supermarket review - C
-27. Delete other user's shopping list - S
-28. Show total list price - S
+THE PriceWise system SHALL PROVIDE users WITH THE ABILITY TO register an account within 30 seconds. (M)
+THE PriceWise system SHALL PROVIDE users WITH THE ABILITY TO search for products by name within 2 seconds. (M)
+THE PriceWise system SHALL PROVIDE users WITH THE ABILITY TO search for supermarkets by name within 2 seconds. (M)
+IF a user selects a product THEN THE PriceWise system SHALL display the product details within 2 seconds. (M)
+IF a user selects a product THEN THE PriceWise system SHALL compare the product prices across available supermarkets within 3 seconds. (M)
+THE PriceWise system SHALL PROVIDE users WITH THE ABILITY TO create a shopping list. (M)
+THE PriceWise system SHALL PROVIDE users WITH THE ABILITY TO edit a shopping list. (M)
+IF a shopping list is completed THEN THE PriceWise system SHALL calculate the total cost for each supermarket within 3 seconds. (M)
+IF the total cost is calculated THEN THE PriceWise system SHALL recommend the most cost-effective supermarket within 2 seconds. (M)
+THE PriceWise system SHOULD PROVIDE users WITH THE ABILITY TO filter products by category. (S)
+THE PriceWise system SHOULD PROVIDE users WITH THE ABILITY TO sort products by price within 2 seconds. (S)
+THE PriceWise system SHOULD PROVIDE users WITH THE ABILITY TO filter products by a price range. (S)
+IF a product is on sale THEN THE PriceWise system SHOULD notify users within 1 minute. (S)
+IF a shopping list is completed THEN THE PriceWise system SHOULD calculate the estimated savings within 3 seconds. (S)
+IF nutritional information is available THEN THE PriceWise system COULD display the nutritional information within 2 seconds. (C)
+THE PriceWise system COULD PROVIDE users WITH THE ABILITY TO submit product reviews. (C)
+THE PriceWise system COULD PROVIDE users WITH THE ABILITY TO submit supermarket reviews. (C)
+THE PriceWise system COULD PROVIDE users WITH THE ABILITY TO share shopping lists with other users. (C)
+THE PriceWise system COULD PROVIDE users WITH THE ABILITY TO mark products as favorites. (C)
+THE PriceWise system WON'T PROVIDE users WITH THE ABILITY TO purchase products directly through the application. (W)
 
 ### Vision Board
 <img width="1920" height="1080" alt="vision board P1" src="https://github.com/user-attachments/assets/4794dda0-678a-4211-84d9-6d3440f027f8" />
