@@ -1,52 +1,51 @@
 ### Requirement priorization:
 **Must Have (M)**
 
-* Users can create a shopping list. (M)
-* When a list is completed, the app suggests the cheapest supermarket. (M)
-* Once a list is finished, the app calculates how much you save compared to the priciest supermarket. (M)
-* Users can edit their shopping lists. (M)
-* Users can delete their shopping lists. (M)
-* Users can search for products by name. (M)
-* Users can search for products by store. (M)
-* Selecting a product compares its price across available supermarkets. (M)
-* Selecting a product shows its details. (M)
+* Create shopping lists (M)
+* Recommend cheapest supermarket (M)
+* Calculate estimated savings (M)
+* Edit shopping lists (M)
+* Delete shopping lists (M)
+* Search products by name (M)
+* Search products by supermarket (M)
+* Compare product prices (M)
+* View product details (M)
 
 **Should Have (S)**
 
-* Users can search for supermarkets by name. (S)
-* Users can filter products by category. (S)
-* Users can sort products by price (low to high or high to low). (S)
-* Users can filter products by price range. (S)
-* Users can share their shopping lists with others. (S)
-* Users can save shopping lists shared by other people. (S)
-* Users can mark products as favorites. (S)
-* Users can remove shopping lists that were shared with them. (S)
-* Once a list is completed, the app calculates the total cost for each supermarket. (S)
-* The app shows supermarket locations. (S)
-* Users can duplicate a shopping list. (S)
-* The app shows the opening hours for each supermarket. (S)
-* The app displays product images. (S)
+* Search supermarkets by name (S)
+* Filter products by category (S)
+* Sort products by price (S)
+* Filter products by price range (S)
+* Share shopping lists (S)
+* Save shared shopping lists (S)
+* Favorite products (S)
+* Delete shared shopping lists (S)
+* Calculate supermarket totals (S)
+* View supermarket locations (S)
+* Duplicate shopping lists (S)
+* View supermarket opening hours (S)
+* View product images (S)
 
 **Could Have (C)**
 
-* Users can sign up for an account. (C)
-* The app notifies users when a product goes on sale. (C)
-* The app shows nutritional info when available. (C)
-* Users can leave reviews for products. (C)
-* Users can leave reviews for supermarkets. (C)
-* Users can log into their account. (C)
-* Users can log out of their account. (C)
-* Users can change their account password. (C)
-* Users can delete their own product reviews. (C)
-* Users can delete their own supermarket reviews. (C)
-* Users can filter supermarkets by how close they are. (C)
+* Register account (C)
+* Sale notifications (C)
+* View nutritional info (C)
+* Review products (C)
+* Review supermarkets (C)
+* Log in (C)
+* Log out (C)
+* Change password (C)
+* Delete product reviews (C)
+* Delete supermarket reviews (C)
+* Filter supermarkets by proximity (C)
 
 **Won't Have (W)**
 
-* There is no shopping cart feature. (W)
-* There is no friend list or social adding feature. (W)
-* Users can't buy products directly through the app. (W)
-
+* Create shopping cart (W)
+* Add friends (W)
+* In-app purchases (W)
 ### Vision Board:
 <img width="1920" height="1080" alt="vision board P1" src="https://github.com/user-attachments/assets/4794dda0-678a-4211-84d9-6d3440f027f8" />
 
