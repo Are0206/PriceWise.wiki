@@ -4,6 +4,6 @@
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | During this week, we defined the functional requirements for our project | I encountered some difficulties when classifying certain requirements as either Must Have or Should Have according to the MoSCoW prioritization method. | we plan to begin with development and integrating some of the project's core requirements. |
-| Santiago Arellano | | | |
+| Santiago Arellano | We began by creating the repository, along with the project backlog and the wiki, where we started documenting our project's functional requirements and classifying them using the MoSCoW prioritization method | It was a little bit difficult to classify the requirements correctly | Begin the project's development |
 | Juan Jose Acevedo Otálvaro | Wrote and named many of the functional requirements, worked on the MoSCoW prioritization, and corrected the Weekly 1 Vision Board. | No | Start planning and working on Sprint 1 |
 | David Santiago Duarte Niño | | | |
