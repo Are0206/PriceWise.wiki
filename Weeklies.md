@@ -2,7 +2,7 @@
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | **Scrum Master:** |
-|-------------------|
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | | | |
 | Santiago Arellano | | | |
 | Juan Jose Acevedo Otálvaro | | | |
