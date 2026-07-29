@@ -5,7 +5,7 @@
 * Recommend cheapest supermarket (M)
 * Calculate estimated savings (M)
 * Edit shopping lists (M)
-* Search supermarkets by name (S)
+* Search supermarkets by name (M)
 * Search products by name (M)
 * Search products by supermarket (M)
 * Compare product prices (M)
