@@ -5,7 +5,7 @@
 * Recommend cheapest supermarket (M)
 * Calculate estimated savings (M)
 * Edit shopping lists (M)
-* Delete shopping lists (M)
+* Search supermarkets by name (S)
 * Search products by name (M)
 * Search products by supermarket (M)
 * Compare product prices (M)
@@ -13,7 +13,7 @@
 
 **Should Have (S)**
 
-* Search supermarkets by name (S)
+
 * Filter products by category (S)
 * Sort products by price (S)
 * Filter products by price range (S)
@@ -26,6 +26,7 @@
 * Duplicate shopping lists (S)
 * View supermarket opening hours (S)
 * View product images (S)
+* Delete shopping lists (S)
 
 **Could Have (C)**
 
