@@ -9,12 +9,12 @@
 | David Santiago Duarte Niño | Develop the requirements and classify them using the MoSCoW method. | No problem | Begin developing the most important requirements. |
 
 
-### Weekly 2 ###
+### Weekly 3 ###
 
 **Scrum Master:** Juan Diego Cortés
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | | | |
 | Santiago Arellano | | | |
-| Juan Jose Acevedo Otálvaro | | | |
+| Juan Jose Acevedo Otálvaro | Discussed the project's architecture and its implementation in Django. | No problems | Start implementing what was discussed |
 | David Santiago Duarte Niño | | | |
