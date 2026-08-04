@@ -17,4 +17,4 @@
 | Juan Diego Cortés | We planned the project architecture and made the base structure for django framework | No issues | Implement some of the M rated requisites |
 | Santiago Arellano | | | |
 | Juan Jose Acevedo Otálvaro | Discussed the project's architecture and its implementation in Django. | No problems | Start implementing what was discussed |
-| David Santiago Duarte Niño | | | |
+| David Santiago Duarte Niño |We are starting to build the project structure in Django. |There were no problems. | Begin implementing the most fundamental requirements.|
