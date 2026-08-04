@@ -7,3 +7,14 @@
 | Santiago Arellano | We began by creating the repository, along with the project backlog and the wiki, where we started documenting our project's functional requirements and classifying them using the MoSCoW prioritization method | It was a little bit difficult to classify the requirements correctly | Begin the project's development |
 | Juan Jose Acevedo Otálvaro | Wrote and named many of the functional requirements, worked on the MoSCoW prioritization, and corrected the Weekly 1 Vision Board. | No | Start planning and working on Sprint 1 |
 | David Santiago Duarte Niño | Develop the requirements and classify them using the MoSCoW method. | No problem | Begin developing the most important requirements. |
+
+
+### Weekly 2 ###
+
+**Scrum Master:** Juan Diego Cortés
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | | | |
+| Santiago Arellano | | | |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
