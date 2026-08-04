@@ -14,7 +14,7 @@
 **Scrum Master:** Juan Diego Cortés
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
-| Juan Diego Cortés | | | |
+| Juan Diego Cortés | We planned the project architecture and made the base structure for django framework | No issues | Implement some of the M rated requisites |
 | Santiago Arellano | | | |
 | Juan Jose Acevedo Otálvaro | Discussed the project's architecture and its implementation in Django. | No problems | Start implementing what was discussed |
 | David Santiago Duarte Niño | | | |
