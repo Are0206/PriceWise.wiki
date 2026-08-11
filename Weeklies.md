@@ -26,5 +26,5 @@
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | worked on the RF 7 and 8 and the web page UI | some conflicts during merges | implement the next assigned RFs |
 | Santiago Arellano |  |  |  |
-| Juan Jose Acevedo Otálvaro | |  | |
+| Juan Jose Acevedo Otálvaro | Closed RF-5 (view product details) and RF-6 (compare product prices) satisfactorily | No problems | Present everything from Sprint 1 |
 | David Santiago Duarte Niño | | ||
