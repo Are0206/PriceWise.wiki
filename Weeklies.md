@@ -27,4 +27,4 @@
 | Juan Diego Cortés | worked on the RF 7 and 8 and the web page UI | some conflicts during merges | implement the next assigned RFs |
 | Santiago Arellano | Worked on RF-1 and RF-2, both implemented successfully. | We had problems merging our branches cause of bad comunication | Start sprint 2 development. |
 | Juan Jose Acevedo Otálvaro | Closed RF-5 (view product details) and RF-6 (compare product prices) satisfactorily | No problems | Present everything from Sprint 1 |
-| David Santiago Duarte Niño | | ||
+| David Santiago Duarte Niño | Worked on requirements RF-3 and RF-4. | No problems. | Review the requirements for Sprint #2. |
