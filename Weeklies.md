@@ -17,7 +17,7 @@
 | Juan Diego Cortés | We planned the project architecture and made the base structure for django framework | No issues | Implement some of the M rated requisites |
 | Santiago Arellano | We started the project planning it's architecture and the development in django. | No, everything was ok. | Start implementing the requirements selected for sprint 1. |
 | Juan Jose Acevedo Otálvaro | Discussed the project's architecture and its implementation in Django. | No problems | Start implementing what was discussed |
-| David Santiago Duarte Niño |We are starting to build the project structure in Django. |There were no problems. | Begin implementing the most fundamental requirements.|
+| David Santiago Duarte Niño |We are starting to build the project structure in Django. | There were no problems. | Begin implementing the most fundamental requirements.|
 
 ### Weekly 4 ###
 
@@ -25,6 +25,6 @@
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | worked on the RF 7 and 8 and the web page UI | some conflicts during merges | implement the next assigned RFs |
-| Santiago Arellano |  |  |  |
+| Santiago Arellano | Worked on RF-1 and RF-2, both implemented successfully. | We had problems merging our branches cause of bad comunication | Start sprint 2 development. |
 | Juan Jose Acevedo Otálvaro | Closed RF-5 (view product details) and RF-6 (compare product prices) satisfactorily | No problems | Present everything from Sprint 1 |
 | David Santiago Duarte Niño | | ||
