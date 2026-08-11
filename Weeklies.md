@@ -18,3 +18,13 @@
 | Santiago Arellano | We started the project planning it's architecture and the development in django. | No, everything was ok. | Start implementing the requirements selected for sprint 1. |
 | Juan Jose Acevedo Otálvaro | Discussed the project's architecture and its implementation in Django. | No problems | Start implementing what was discussed |
 | David Santiago Duarte Niño |We are starting to build the project structure in Django. |There were no problems. | Begin implementing the most fundamental requirements.|
+
+### Weekly 4 ###
+
+**Scrum Master:** Juan Diego Cortés
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | worked on the RF 7 and 8 and the web page UI | some conflicts during merges | implement the next asigned RFs |
+| Santiago Arellano |  |  |  |
+| Juan Jose Acevedo Otálvaro | |  | |
+| David Santiago Duarte Niño | | ||
