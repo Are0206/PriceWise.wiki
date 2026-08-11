@@ -24,7 +24,7 @@
 **Scrum Master:** Juan Diego Cortés
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
-| Juan Diego Cortés | worked on the RF 7 and 8 and the web page UI | some conflicts during merges | implement the next asigned RFs |
+| Juan Diego Cortés | worked on the RF 7 and 8 and the web page UI | some conflicts during merges | implement the next assigned RFs |
 | Santiago Arellano |  |  |  |
 | Juan Jose Acevedo Otálvaro | |  | |
 | David Santiago Duarte Niño | | ||
