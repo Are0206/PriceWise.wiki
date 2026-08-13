@@ -7,3 +7,21 @@ Comparar precios entre supermercados hoy es lento y manual, cada super tiene su 
 Es por eso que en nuestro equipo conformado por Juan Diego Cortés (Scrum Master), Santiago Arellano, Juan Jose Acevedo Otálvaro, David Santiago Duarte Niño hemos creado **PriceWise**. Una app web donde el usuario busca productos, arma su lista de compras y PriceWise calcula automáticamente en qué supermercado le sale más barata toda la lista, no producto por producto, sino la compra completa. Incluye comparación de precios, visualización de productos y recomendación del supermercado más económico.
 
 Status del proyecto: Fase de análisis y especificación cerrada, Vision Board, público objetivo, priorización MoSCoW y requisitos funcionales (36, con criterios medibles) ya documentados en la wiki. Arquitectura discutida (implementación en Django). Arrancando Sprint 1: desarrollo del MVP con Scrum.
+
+
+## Retrospective
+ 
+#### What should we continue doing?
+ 
+- Writing every requirement with the formal MoSCoW + Shall/Should/Could/Won't template before touching code — it kept Sprint 1 scope unambiguous.
+- One branch and one pull request per requirement, with a clear "Closes #N" link and a short test plan in the PR description.
+- Reviewing and merging through pull requests instead of pushing straight to a shared branch.
+#### What should we start doing?
+ 
+- Writing automated tests for the `shopping_lists` and `core` apps — right now only the `products` app has real test coverage.
+- Merging every feature branch into `develop` first, and only ever promoting `develop` → `main` as its own separate step. Twice this sprint a feature branch got merged straight into `main`, which left `main` and `develop` out of sync.
+- A quick heads-up in the team chat before merging a branch that touches shared files (templates, `urls.py`) — most of this sprint's merge conflicts came from two people editing the same file without knowing.
+#### What should we stop doing?
+ 
+- Reusing an existing GitHub issue for a different requirement than the one it was created for (issue #8 started as "recommend cheapest product" and was silently repurposed into "recommend cheapest supermarket"). It breaks traceability between the spec and the tracker.
+- Merging PRs into `main` directly — issues linked with "Closes #N" only auto-close when merged into the repository's default branch, so issues stayed open on GitHub even after the feature was actually done in `develop`.
