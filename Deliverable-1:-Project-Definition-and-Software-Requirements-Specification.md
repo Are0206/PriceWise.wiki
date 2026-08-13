@@ -80,10 +80,6 @@ Because the shopper group is broad and assumes no technical background, the inte
  
 **k) Physical/mental considerations.** The interface must remain usable by shoppers consulting the product inside a store on a mobile device, where attention is divided and screen space is limited.
  
-### 1.5. Product vision board
- 
-![PriceWise vision board](https://github.com/user-attachments/assets/4794dda0-678a-4211-84d9-6d3440f027f8)
- 
 ---
  
 ## 2. Specific requirements
