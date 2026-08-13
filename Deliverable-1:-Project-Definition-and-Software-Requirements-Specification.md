@@ -191,4 +191,4 @@ These statements document the boundaries of the product scope. They are recorded
 
 ## 3. Video
  
-**Link:** *(add the video URL here)*
+**Link:** *https://youtu.be/GJxATbOiG58?si=RqR-m2asBzsVEnwq*
