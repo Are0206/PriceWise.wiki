@@ -28,3 +28,13 @@
 | Santiago Arellano | Worked on RF-1 and RF-2, both implemented successfully. | We had problems merging our branches cause of bad comunication | Start sprint 2 development. |
 | Juan Jose Acevedo Otálvaro | Closed RF-5 (view product details) and RF-6 (compare product prices) satisfactorily | No problems | Present everything from Sprint 1 |
 | David Santiago Duarte Niño | Worked on requirements RF-3 and RF-4. | No problems. | Review the requirements for Sprint #2. |
+
+### Weekly 5 ###
+
+**Scrum Master:** 
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | | | |
+| Santiago Arellano | | | |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
