@@ -34,7 +34,7 @@
 **Scrum Master:** 
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
-| Juan Diego Cortés | | | |
+| Juan Diego Cortés | considerating the wwebscraping integration and assigning the RF for the sprint| No | Start implementing the first RF for this sprint |
 | Santiago Arellano | | | |
 | Juan Jose Acevedo Otálvaro | | | |
 | David Santiago Duarte Niño | | | |
