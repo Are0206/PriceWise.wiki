@@ -31,10 +31,10 @@
 
 ### Weekly 5 ###
 
-**Scrum Master: David Santiago Duarte Niño ** 
+**Scrum Master:** David Santiago Duarte Niño 
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | considerating the wwebscraping integration and assigning the RF for the sprint| No | Start implementing the first RF for this sprint |
 | Santiago Arellano | | | |
 | Juan Jose Acevedo Otálvaro | | | |
-| David Santiago Duarte Niño | | | |
+| David Santiago Duarte Niño |Present the first sprint of the project and implement recommendations. | No. |Plan the requirements for the second sprint. |
