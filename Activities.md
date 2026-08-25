@@ -89,3 +89,7 @@
 35. The PriceWise system won't provide users with the ability to create a shopping cart under any circumstance. (W)
 36. The PriceWise system won't provide users with the ability to add other users as friends under any circumstance. (W)
 37. The PriceWise system won't allow users to purchase products directly through the application under any circumstance. (W)
+
+### Components Diagram:
+<img width="1325" height="709" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/691f5234-4fe8-4a24-ba44-764655fea1c5" />
+
