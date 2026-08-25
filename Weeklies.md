@@ -38,3 +38,12 @@
 | Santiago Arellano | | | |
 | Juan Jose Acevedo Otálvaro | Presented Sprint 1 and started designing the implementations recommended by the professor. | No | Start implementing |
 | David Santiago Duarte Niño |Present the first sprint of the project and implement recommendations. | No. |Plan the requirements for the second sprint. |
+
+
+**Scrum Master:** David Santiago Duarte Niño 
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | implementend the RF-12 (filter products by categories) | some conflicts when adding the new Categories models to the database | start considering the implementation of the next assigned Rf for this sprint |
+| Santiago Arellano | | | |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
