@@ -91,6 +91,6 @@
 37. The PriceWise system won't allow users to purchase products directly through the application under any circumstance. (W)
 
 ### Components Diagram:
-<img width="1325" height="709" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/3f3683d1-87aa-42e5-9237-cc53b5c17ce4" />
+<img width="1695" height="892" alt="image" src="https://github.com/user-attachments/assets/284761d3-92be-4af0-8ec8-d95d4c55c2ac" />
 
 
