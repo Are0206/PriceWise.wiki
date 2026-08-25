@@ -37,7 +37,7 @@
 | Juan Diego Cortés | considerating the wwebscraping integration and assigning the RF for the sprint| No | Start implementing the first RF for this sprint |
 | Santiago Arellano | | | |
 | Juan Jose Acevedo Otálvaro | Presented Sprint 1 and started designing the implementations recommended by the professor. | No | Start implementing |
-| David Santiago Duarte Niño |Present the first sprint of the project and implement recommendations. | No. |Plan the requirements for the second sprint. |
+| David Santiago Duarte Niño |Present the first sprint of the project and implement recommendations. | No. |Plan the requirements for the second sprint.|
 
 ## Weekly 6 ##
 
