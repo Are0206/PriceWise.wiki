@@ -100,11 +100,11 @@ Wireframes (desktop) for the 8 Sprint 2 views:
 |---|---|---|---|---|
 | RF-5 | Delete a shopping list | In progress | 2 | Juan Jose |
 | RF-13 | Sort products by price | In progress | 2 | Juan Jose |
-| RF-12 | Filter products by category | In progress | 2 | Juan Diego |
-| RF-15 | Share shopping lists | Not started (blocked by RF-24/RF-29) | 2 | Juan Diego |
-| RF-14 | Filter products by price range | In progress | 2 | Santiago |
-| RF-24 | Register account | Not started | 2 | Santiago |
-| RF-17 | Mark products as favorites | Not started (blocked by RF-24/RF-29) | 2 | David |
+| RF-12 | Filter products by category | Done | 2 | Juan Diego |
+| RF-15 | Share shopping lists | Not started (blocked by RF-29) | 2 | Juan Diego |
+| RF-14 | Filter products by price range | Done | 2 | Santiago |
+| RF-24 | Register account | Done | 2 | Santiago |
+| RF-17 | Mark products as favorites | Not started (blocked by RF-29) | 2 | David |
 | RF-29 | Log in | Not started | 2 | David |
 
 **Postponed (this sprint):**
