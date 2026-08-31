@@ -25,14 +25,28 @@
 
 ## 2. Mockups
 
-![PriceWise Sprint 2 mockups](mockups.png)
+Wireframes (desktop) for the 8 Sprint 2 views:
 
-- **a** — Delete list: full list table + confirmation modal
-- **b** — Main view with integrated sidebar: categories + sort + price range + 4-column grid with favorites
-- **c/d** — Detail of sort and range controls (live in the sidebar from **b**)
-- **e** — Share list: link/user tabs modal over the list detail
-- **f** — Product detail at desktop scale, with favorite toggle and per-supermarket prices
-- **g** — Registration, centered with generous whitespace
+**RF-5 · Delete shopping list** — full list table + confirmation modal
+![RF-5 delete shopping list](mockup-1a-delete-list.png)
+
+**RF-12 · Filter products by category** — main view with sticky sidebar (categories, sort, price range) + 4-column grid with favorites
+![RF-12 main view with sidebar](mockup-1b-main-sidebar.png)
+
+**RF-13 · Sort by price** / **RF-14 · Filter by price range** — detail of both controls (live in the sidebar above)
+![RF-13 and RF-14 sort and range controls](mockup-1c-1d-sort-range.png)
+
+**RF-15 · Share shopping list** — link/user tabs modal over the list detail
+![RF-15 share shopping list](mockup-1e-share-list.png)
+
+**RF-17 · Mark products as favorites** — product detail at desktop scale, with favorite toggle and per-supermarket prices
+![RF-17 product detail with favorite](mockup-1f-product-favorite.png)
+
+**RF-24 · Register account** — centered, generous whitespace
+![RF-24 register account](mockup-1g-register.png)
+
+**RF-29 · Log in** — with inline error state
+![RF-29 log in](mockup-1h-login.png)
 - **h** — Log in, with inline error state
 
 ---
