@@ -25,7 +25,15 @@
 
 ## 2. Mockups
 
-*Pending.* Wireframes for the 8 Sprint 2 views (delete list, filter by category, sort by price, filter by price range, share list, favorites, register, log in) are being generated — to be added here once ready.
+![PriceWise Sprint 2 mockups](mockups.png)
+
+- **a** — Delete list: full list table + confirmation modal
+- **b** — Main view with integrated sidebar: categories + sort + price range + 4-column grid with favorites
+- **c/d** — Detail of sort and range controls (live in the sidebar from **b**)
+- **e** — Share list: link/user tabs modal over the list detail
+- **f** — Product detail at desktop scale, with favorite toggle and per-supermarket prices
+- **g** — Registration, centered with generous whitespace
+- **h** — Log in, with inline error state
 
 ---
 
