@@ -13,15 +13,13 @@
 
 ![PriceWise deployment diagram](deployment-diagram.png)
 
-No hosting has been provisioned yet, so this reflects the actual dev environment the team runs today: a browser talking over HTTP/TCP-IP to a single local host, where a Python 3.14 runtime runs the Django 6.0.7 application (`core`, `products`, `shopping_lists`) against an embedded SQLite database and serves static/media files from the local filesystem.
-
 ### 1.2. Component Diagram
 
-See [Activities](Activities) — "Components Diagram" section.
+![PriceWise component diagram](component-diagram.png)
 
 ### 1.3. Data Model
 
-See [Activities](Activities) — "Data Diagram" section. This matches the current `Product` / `Supermarket` / `Price` / `ShoppingList` / `ShoppingListItem` models exactly (verified field by field against the code).
+![PriceWise data model](data-model.png)
 
 ---
 
