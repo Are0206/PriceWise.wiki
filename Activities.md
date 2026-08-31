@@ -90,8 +90,10 @@
 36. The PriceWise system won't provide users with the ability to add other users as friends under any circumstance. (W)
 37. The PriceWise system won't allow users to purchase products directly through the application under any circumstance. (W)
 
-### Components Diagram:
+### Components Diagram
 <img width="1695" height="892" alt="image" src="https://github.com/user-attachments/assets/284761d3-92be-4af0-8ec8-d95d4c55c2ac" />
 
 ### Data Diagram
 <img width="1280" height="808" alt="image" src="https://github.com/user-attachments/assets/d79f2acf-e866-470d-b0db-ce6da103fab9" />
+
+### Deployment Diagram
