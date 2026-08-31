@@ -25,3 +25,7 @@ Status del proyecto: Fase de análisis y especificación cerrada, Vision Board, 
  
 - Reusing an existing GitHub issue for a different requirement than the one it was created for (issue #8 started as "recommend cheapest product" and was silently repurposed into "recommend cheapest supermarket"). It breaks traceability between the spec and the tracker.
 - Merging PRs into `main` directly — issues linked with "Closes #N" only auto-close when merged into the repository's default branch, so issues stayed open on GitHub even after the feature was actually done in `develop`.
+
+#### Sprint 2 update
+
+`main` fell 9 commits behind `develop` again this sprint (RF-12, RF-14, RF-24 all landed only on `develop`) — the exact same "stop doing" item from above happened again. Re-synced both branches; the fix needs to become a habit, not a one-off cleanup.
