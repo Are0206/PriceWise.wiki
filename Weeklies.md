@@ -54,7 +54,7 @@
 **Scrum Master:** David Santiago Duarte Niño 
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
-| Juan Diego Cortés | Implemented the RF-15 (Share shopping lists) | Nothing | improve the app UI |
+| Juan Diego Cortés | Implemented the RF-15 (Share shopping lists) | Nothing | work on the app UI |
 | Santiago Arellano | | | |
 | Juan Jose Acevedo Otálvaro | | | |
 | David Santiago Duarte Niño | | | |
