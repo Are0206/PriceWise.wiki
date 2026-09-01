@@ -47,4 +47,4 @@
 | Juan Diego Cortés | implementend the RF-12 (filter products by categories) | some conflicts when adding the new Categories models to the database | start considering the implementation of the next assigned Rf for this sprint |
 | Santiago Arellano | Started creating RF-14 and some deliverable 2 points | Not finished yet | Complete both tasks  |
 | Juan Jose Acevedo Otálvaro | Created and started implementing RF-5 (delete shopping lists) and RF-13 (sort products by price) | No | Keep developing RF-5 and RF-13 |
-| David Santiago Duarte Niño | | | |
+| David Santiago Duarte Niño |Create some project diagrams | No. | Begin with the development of RF-17 and RF-29 |
