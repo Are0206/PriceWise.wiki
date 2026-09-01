@@ -2,7 +2,7 @@
 
 **Course:** ST0251 — 2026-2
 **Project:** PriceWise
-**Team members:** Juan Diego Cortés (Scrum Master), Santiago Arellano Lopez, Juan Jose Acevedo Otálvaro, David Santiago Duarte Niño
+**Team members:** Juan Diego Cortés, Santiago Arellano Lopez, Juan Jose Acevedo Otálvaro, David Santiago Duarte Niño (Scrum Master)
 **Repository:** https://github.com/Are0206/PriceWise
 
 ---
