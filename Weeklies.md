@@ -48,3 +48,13 @@
 | Santiago Arellano | Started creating RF-14 and some deliverable 2 points | Not finished yet | Complete both tasks  |
 | Juan Jose Acevedo Otálvaro | Created and started implementing RF-5 (delete shopping lists) and RF-13 (sort products by price) | No | Keep developing RF-5 and RF-13 |
 | David Santiago Duarte Niño |Create some project diagrams | No. | Begin with the development of RF-17 and RF-29 |
+
+### Weekly 7 ###
+
+**Scrum Master:** David Santiago Duarte Niño 
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | Implemented the RF-15 (Share shopping lists) | Nothing | improve the app UI |
+| Santiago Arellano | | | |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
