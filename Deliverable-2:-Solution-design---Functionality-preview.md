@@ -66,11 +66,11 @@ Wireframes (desktop) for the 8 Sprint 2 views:
 **Link:** https://youtu.be/DwjiXHTqbk8
 
 **Checklist:**
-- [ ] All four members appear at some point
-- [ ] Length 4:00–5:00 minutes
-- [ ] Pitch by one member — team, project name, problem, solution, where we are / where we're going [1:00]
-- [ ] Explanation (not reading) of the requirements addressed in this delivery [2:00]
-- [ ] Evidence of compliance with the requirements planned for this iteration [2:00]
+- [x] All four members appear at some point
+- [x] Length 4:00–5:00 minutes
+- [x] Pitch by one member — team, project name, problem, solution, where we are / where we're going [1:00]
+- [x] Explanation (not reading) of the requirements addressed in this delivery [2:00]
+- [x] Evidence of compliance with the requirements planned for this iteration [2:00]
 
 ---
 
