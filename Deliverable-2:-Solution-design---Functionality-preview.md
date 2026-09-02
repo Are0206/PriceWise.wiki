@@ -63,7 +63,7 @@ Wireframes (desktop) for the 8 Sprint 2 views:
 
 ## 4. Video
 
-**Link:** *(to be added)*
+**Link:** https://youtu.be/DwjiXHTqbk8
 
 **Checklist:**
 - [ ] All four members appear at some point
