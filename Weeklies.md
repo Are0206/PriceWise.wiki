@@ -56,5 +56,5 @@
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | Implemented the RF-15 (Share shopping lists) | Nothing | work on the app UI |
 | Santiago Arellano | | | |
-| Juan Jose Acevedo Otálvaro | | | |
+| Juan Jose Acevedo Otálvaro | Implemented our assigned requirements for Sprint 2 (RF-5 and RF-13) | No | Present Sprint 2 |
 | David Santiago Duarte Niño | | | |
