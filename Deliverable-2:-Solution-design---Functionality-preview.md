@@ -11,8 +11,7 @@
 
 ### 1.1. Deployment Diagram
 
-![PriceWise deployment diagram] <img width="1024" height="725" alt="Deployment diagram" src="https://github.com/user-attachments/assets/fb016c7a-97b5-4f07-8d44-1393d0ad9cdd" />
-
+![PriceWise deployment diagram] <img width="2440" height="1728" alt="deployment-diagram" src="https://github.com/user-attachments/assets/6e92afbc-634f-4f00-a4ff-dc7782e7f8c0" />
 
 ### 1.2. Component Diagram
 
