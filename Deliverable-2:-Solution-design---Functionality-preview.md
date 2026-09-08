@@ -100,8 +100,8 @@ Wireframes (desktop) for the 8 Sprint 2 views:
 
 | ID | Requirement | Status | Sprint | Responsible |
 |---|---|---|---|---|
-| RF-5 | Delete a shopping list | In progress | 2 | Juan Jose |
-| RF-13 | Sort products by price | In progress | 2 | Juan Jose |
+| RF-5 | Delete a shopping list | Done  | 2 | Juan Jose |
+| RF-13 | Sort products by price | Done  | 2 | Juan Jose |
 | RF-12 | Filter products by category | Done | 2 | Juan Diego |
 | RF-15 | Share shopping lists | Done  | 2 | Juan Diego |
 | RF-14 | Filter products by price range | Done | 2 | Santiago |
