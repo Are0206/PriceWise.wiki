@@ -16,7 +16,8 @@
 
 ### 1.2. Component Diagram
 
-<img width="1229" height="559" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/9b5a44ac-6041-494f-a4fc-d610168a94c0" />
+<img width="1229" height="559" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/70c3dbb8-a9be-4544-bb7e-9e9e828cd1d9" />
+
 
 
 ### 1.3. Data Model
