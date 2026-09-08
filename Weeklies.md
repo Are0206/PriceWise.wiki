@@ -55,6 +55,6 @@
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | Implemented the RF-15 (Share shopping lists) | Nothing | work on the app UI |
-| Santiago Arellano | | | |
+| Santiago Arellano | RF-14 and RF-24 done and implemented. Documentation also done | Implement my requirements with my teamate's was a little difficult | Prepare the presentation |
 | Juan Jose Acevedo Otálvaro | Implemented our assigned requirements for Sprint 2 (RF-5 and RF-13) | No | Present Sprint 2 |
 | David Santiago Duarte Niño | | | |
