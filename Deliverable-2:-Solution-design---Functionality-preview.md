@@ -11,11 +11,12 @@
 
 ### 1.1. Deployment Diagram
 
-![PriceWise deployment diagram] <img width="2440" height="1728" alt="deployment-diagram" src="https://github.com/user-attachments/assets/6e92afbc-634f-4f00-a4ff-dc7782e7f8c0" />
+<img width="1024" height="725" alt="image" src="https://github.com/user-attachments/assets/676f62f6-0b62-43be-988b-1c16901d588a" />
+
 
 ### 1.2. Component Diagram
 
-![PriceWise component diagram] <img width="1229" height="559" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/9b5a44ac-6041-494f-a4fc-d610168a94c0" />
+<img width="1229" height="559" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/9b5a44ac-6041-494f-a4fc-d610168a94c0" />
 
 
 ### 1.3. Data Model
