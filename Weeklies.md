@@ -66,5 +66,5 @@
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés |  |  |  |
 | Santiago Arellano | We refined some errors in the code and prepared the Sprint 2 presentation | No | Start planning Sprint 3 and It's requirements |
-| Juan Jose Acevedo Otálvaro |  |  | |
+| Juan Jose Acevedo Otálvaro | Presented Sprint 2 | No | Start designing what the professor commented on |
 | David Santiago Duarte Niño | | | |
