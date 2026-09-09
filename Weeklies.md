@@ -58,3 +58,13 @@
 | Santiago Arellano | RF-14 and RF-24 done and implemented. Documentation also done | Implement my requirements with my teamate's was a little difficult | Prepare the presentation |
 | Juan Jose Acevedo Otálvaro | Implemented our assigned requirements for Sprint 2 (RF-5 and RF-13) | No | Present Sprint 2 |
 | David Santiago Duarte Niño | | | |
+
+### Weekly 8 ###
+
+**Scrum Master:** David Santiago Duarte Niño 
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés |  |  |  |
+| Santiago Arellano | We refined some errors in the code and prepared the Sprint 2 presentation | No | Start planning Sprint 3 and It's requirements |
+| Juan Jose Acevedo Otálvaro |  |  | |
+| David Santiago Duarte Niño | | | |
