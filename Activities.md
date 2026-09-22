@@ -1,4 +1,4 @@
-### Requirement priorization:
+# Requirement priorization:
 **Must Have (M)**
 
 * Create shopping lists (M)
@@ -51,7 +51,7 @@
 ### Vision Board:
 <img width="1920" height="1080" alt="vision board P1" src="https://github.com/user-attachments/assets/4794dda0-678a-4211-84d9-6d3440f027f8" />
 
-### Requirement Template:
+# Requirement Template:
 1. The PriceWise system shall provide users with the ability to create a shopping list within 2 seconds. (M)
 2. If a shopping list is completed then the PriceWise system shall recommend the most cost-effective supermarket within 2 seconds. (M)
 3. If a shopping list is completed then the PriceWise system shall calculate the estimated savings compared to the most expensive supermarket within 3 seconds. (M)
@@ -90,23 +90,29 @@
 36. The PriceWise system won't provide users with the ability to add other users as friends under any circumstance. (W)
 37. The PriceWise system won't allow users to purchase products directly through the application under any circumstance. (W)
 
-### Components Diagram
+#Diagrams
+
+## Components Diagram
 <img width="1695" height="892" alt="image" src="https://github.com/user-attachments/assets/284761d3-92be-4af0-8ec8-d95d4c55c2ac" />
 
-### Data Diagram
+## Data Diagram
 <img width="1280" height="808" alt="image" src="https://github.com/user-attachments/assets/d79f2acf-e866-470d-b0db-ce6da103fab9" />
 
-### Deployment Diagram
+## Deployment Diagram
 <img width="901" height="638" alt="image" src="https://github.com/user-attachments/assets/2c4f5c70-7a65-4c93-a082-de1ba87f64f6" />
 
-### Logo 
+# Brand Identity
+## Logo 
 <img width="800" height="242" alt="image" src="https://github.com/user-attachments/assets/06e0cf29-53b8-4ce4-a693-936bf81b1ca2" />
 
+## Slogan 
+### Your whole list. The lowest total.
 
-### Slogan 
-#### Your whole list. The lowest total.
-
-### Color palette
+## Color palette
 <img width="1058" height="357" alt="image" src="https://github.com/user-attachments/assets/adad6083-8c85-43f5-9b9d-e369273f07c5" />
+
+
+# UX Evaluation
+[11.2. ST0251-2026-2 Plantilla_Evaluacion_Usabilidad_UX (1).xlsx](https://github.com/user-attachments/files/32527260/11.2.ST0251-2026-2.Plantilla_Evaluacion_Usabilidad_UX.1.xlsx)
 
 
