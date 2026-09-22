@@ -105,7 +105,7 @@
 <img width="800" height="242" alt="image" src="https://github.com/user-attachments/assets/06e0cf29-53b8-4ce4-a693-936bf81b1ca2" />
 
 ## Slogan 
-### Your whole list. The lowest total.
+_"Your whole list. The lowest total."_
 
 ## Color palette
 <img width="1058" height="357" alt="image" src="https://github.com/user-attachments/assets/adad6083-8c85-43f5-9b9d-e369273f07c5" />
