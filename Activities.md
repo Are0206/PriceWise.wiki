@@ -114,5 +114,7 @@ _"Your whole list. The lowest total."_
 # UX Evaluation
 [autoevalution_UX.xlsx](https://github.com/user-attachments/files/32527414/autoevalution_UX.xlsx)
 
-
+# Updated Diagrams
+## Component Diagram
+[diagrama de componentes sprint 3.drawio](https://github.com/user-attachments/files/32541590/diagrama.de.componentes.sprint.3.drawio)
 
