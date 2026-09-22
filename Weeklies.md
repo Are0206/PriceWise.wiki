@@ -57,7 +57,7 @@
 | Juan Diego Cortés | Implemented the RF-15 (Share shopping lists) | Nothing | work on the app UI |
 | Santiago Arellano | RF-14 and RF-24 done and implemented. Documentation also done | Implement my requirements with my teamate's was a little difficult | Prepare the presentation |
 | Juan Jose Acevedo Otálvaro | Implemented our assigned requirements for Sprint 2 (RF-5 and RF-13) | No | Present Sprint 2 |
-| David Santiago Duarte Niño | Implemented RF-29 and RF-17| No | Prepare the second sprint presentation |
+| David Santiago Duarte Niño | Implemented RF-29 and RF-17.| No.| Prepare the second sprint presentation. |
 
 ### Weekly 8 ###
 
@@ -67,7 +67,7 @@
 | Juan Diego Cortés | Worked in styling the app views | No  | Prepare for the sprint retroalimentation |
 | Santiago Arellano | We refined some errors in the code and prepared the Sprint 2 presentation | No | Start planning Sprint 3 and It's requirements |
 | Juan Jose Acevedo Otálvaro | Presented Sprint 2 | No | Start designing what the professor commented on |
-| David Santiago Duarte Niño | | | |
+| David Santiago Duarte Niño | We presented the second sprint | No.| Take corrections into account and plan requirements for Sprint 3.|
 
 ### Weekly 9 ###
 
