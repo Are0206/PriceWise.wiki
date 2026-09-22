@@ -76,7 +76,7 @@
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | start planning sprint 3 | No | Fix past sprint observations  |
 | Santiago Arellano |  | | |
-| Juan Jose Acevedo Otálvaro | | | |
+| Juan Jose Acevedo Otálvaro | Started planning Sprint 3 | No | Start implementing |
 | David Santiago Duarte Niño | Plan the requirements for the third sprint. | None. | Start the division of the requirements. |
 
 ### Weekly 10 ###
@@ -86,6 +86,6 @@
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | ammend the past spring observations  | No | start Working on the RF-34 |
 | Santiago Arellano |  | | |
-| Juan Jose Acevedo Otálvaro | | | |
+| Juan Jose Acevedo Otálvaro | Defined the scrum master and other details for Sprint 3 | No | Keep developing |
 | David Santiago Duarte Niño |We decided the scrum master and met with the managers. | None.| Start the development of my requirements for sprint 3. |
 
