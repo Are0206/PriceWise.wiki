@@ -64,7 +64,28 @@
 **Scrum Master:** David Santiago Duarte Niño 
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
-| Juan Diego Cortés |  |  |  |
+| Juan Diego Cortés | Worked in styling the app views | No  | Prepare for the sprint retroalimentation |
 | Santiago Arellano | We refined some errors in the code and prepared the Sprint 2 presentation | No | Start planning Sprint 3 and It's requirements |
 | Juan Jose Acevedo Otálvaro | Presented Sprint 2 | No | Start designing what the professor commented on |
 | David Santiago Duarte Niño | | | |
+
+### Weekly 9 ###
+
+**Scrum Master:** 
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | start planning sprint 3 | No | Fix past sprint observations  |
+| Santiago Arellano |  | | |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
+
+### Weekly 10 ###
+
+**Scrum Master:** 
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | ammend the past spring observations  | No | Worked on the RF-34 |
+| Santiago Arellano |  | | |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
+
