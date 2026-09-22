@@ -57,7 +57,7 @@
 | Juan Diego Cortés | Implemented the RF-15 (Share shopping lists) | Nothing | work on the app UI |
 | Santiago Arellano | RF-14 and RF-24 done and implemented. Documentation also done | Implement my requirements with my teamate's was a little difficult | Prepare the presentation |
 | Juan Jose Acevedo Otálvaro | Implemented our assigned requirements for Sprint 2 (RF-5 and RF-13) | No | Present Sprint 2 |
-| David Santiago Duarte Niño | | | |
+| David Santiago Duarte Niño | Implemented RF-| | |
 
 ### Weekly 8 ###
 
