@@ -84,7 +84,7 @@
 **Scrum Master:** 
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
-| Juan Diego Cortés | ammend the past spring observations  | No | Worked on the RF-34 |
+| Juan Diego Cortés | ammend the past spring observations  | No | start Working on the RF-34 |
 | Santiago Arellano |  | | |
 | Juan Jose Acevedo Otálvaro | | | |
 | David Santiago Duarte Niño | | | |
