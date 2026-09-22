@@ -112,6 +112,7 @@
 
 
 # UX Evaluation
-[11.2. ST0251-2026-2 Plantilla_Evaluacion_Usabilidad_UX (1).xlsx](https://github.com/user-attachments/files/32527260/11.2.ST0251-2026-2.Plantilla_Evaluacion_Usabilidad_UX.1.xlsx)
+[autoevalution_UX.xlsx](https://github.com/user-attachments/files/32527414/autoevalution_UX.xlsx)
+
 
 
