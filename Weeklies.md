@@ -71,21 +71,21 @@
 
 ### Weekly 9 ###
 
-**Scrum Master:** 
+**Scrum Master:** Santiago Arellano
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | start planning sprint 3 | No | Fix past sprint observations  |
 | Santiago Arellano |  | | |
 | Juan Jose Acevedo Otálvaro | | | |
-| David Santiago Duarte Niño | | | |
+| David Santiago Duarte Niño | Plan the requirements for the third sprint. | None. | Start the division of the requirements. |
 
 ### Weekly 10 ###
 
-**Scrum Master:** 
+**Scrum Master:** Santiago Arellano
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | ammend the past spring observations  | No | start Working on the RF-34 |
 | Santiago Arellano |  | | |
 | Juan Jose Acevedo Otálvaro | | | |
-| David Santiago Duarte Niño | | | |
+| David Santiago Duarte Niño |We decided the scrum master and met with the managers. | None.| Start the development of my requirements for sprint 3. |
 
