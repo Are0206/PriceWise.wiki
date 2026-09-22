@@ -116,5 +116,5 @@ _"Your whole list. The lowest total."_
 
 # Updated Diagrams
 ## Component Diagram
-[diagrama de componentes sprint 3.drawio](https://github.com/user-attachments/files/32541590/diagrama.de.componentes.sprint.3.drawio)
+<img width="1512" height="552" alt="diagrama de componentes sprint 3 drawio (1)" src="https://github.com/user-attachments/assets/4d18b5fc-4716-4555-acc9-f61bd6342583" />
 
