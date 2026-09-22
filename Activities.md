@@ -100,10 +100,11 @@
 <img width="901" height="638" alt="image" src="https://github.com/user-attachments/assets/2c4f5c70-7a65-4c93-a082-de1ba87f64f6" />
 
 ### Logo 
-<img width="3008" height="704" alt="image" src="https://github.com/user-attachments/assets/aea3029d-7d31-44ea-93a8-5f40125da0d9" />
+<img width="800" height="242" alt="image" src="https://github.com/user-attachments/assets/06e0cf29-53b8-4ce4-a693-936bf81b1ca2" />
+
 
 ### Slogan 
-##### Your whole list. The lowest total.
+#### Your whole list. The lowest total.
 
 ### Color palette
 <img width="1058" height="357" alt="image" src="https://github.com/user-attachments/assets/adad6083-8c85-43f5-9b9d-e369273f07c5" />
