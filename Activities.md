@@ -122,6 +122,6 @@ _"Your whole list. The lowest total."_
 <img width="1512" height="552" alt="diagrama de componentes sprint 3 drawio (1)" src="https://github.com/user-attachments/assets/4d18b5fc-4716-4555-acc9-f61bd6342583" />
 
 ## Data Diagram
-<img width="1024" height="560" alt="image" src="https://github.com/user-attachments/assets/01d675e9-7f83-48e9-aaae-36ff03e1a584" />
+<img width="1024" height="560" alt="image" src="https://github.com/user-attachments/assets/7e064712-b566-42d2-82de-79197501fd76" />
 
 
