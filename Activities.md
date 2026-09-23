@@ -116,7 +116,7 @@ _"Your whole list. The lowest total."_
 
 # Updated Diagrams
 ## Deployment Diagram
-<img width="2440" height="1728" alt="deplyment diagram updated" src="https://github.com/user-attachments/assets/c10d3a79-d111-4fe3-abf6-fdcf19da5f50" />
+<img width="1024" height="725" alt="image" src="https://github.com/user-attachments/assets/b87dcb9a-f78e-4fbc-8fe5-285c13d9390c" />
 
 ## Component Diagram
 <img width="1512" height="552" alt="diagrama de componentes sprint 3 drawio (1)" src="https://github.com/user-attachments/assets/4d18b5fc-4716-4555-acc9-f61bd6342583" />
