@@ -89,3 +89,13 @@
 | Juan Jose Acevedo Otálvaro | Defined the scrum master and other details for Sprint 3 | No | Keep developing |
 | David Santiago Duarte Niño |We decided the scrum master and met with the managers. | None.| Start the development of my requirements for sprint 3. |
 
+### Weekly 11 ###
+
+**Scrum Master:** Santiago Arellano
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | started working on the RF-34: review supermarkets| No | Fully implement this requirement and start working on the RF-35: review supermarkets |
+| Santiago Arellano | | | |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
+
