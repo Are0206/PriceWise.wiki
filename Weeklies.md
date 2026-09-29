@@ -95,7 +95,7 @@
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | started working on the RF-34: review supermarkets| No | Fully implement this requirement and start working on the RF-35: review supermarkets |
-| Santiago Arellano | | | |
+| Santiago Arellano | Strarted working on the deliverable and RF-36 | Some issues implementing the new color palette | Solve my problems and end RF-36 and RF-37 |
 | Juan Jose Acevedo Otálvaro | | | |
 | David Santiago Duarte Niño | | | |
 
