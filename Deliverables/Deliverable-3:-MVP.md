@@ -11,7 +11,7 @@
 
 ### 1.1. Deployment Diagram
 
-<img width="1024" height="725" alt="PriceWise deployment diagram, Sprint 3" src="https://github.com/user-attachments/assets/b87dcb9a-f78e-4fbc-8fe5-285c13d9390c" />
+> TODO: diagram pending — being redone for this sprint.
 
 **Nodes and technologies:**
 
@@ -23,7 +23,7 @@
 
 ### 1.2. Component Diagram
 
-<img width="1512" height="552" alt="PriceWise component diagram, Sprint 3" src="https://github.com/user-attachments/assets/4d18b5fc-4716-4555-acc9-f61bd6342583" />
+> TODO: diagram pending — being redone for this sprint.
 
 **Architecture overview:**
 
@@ -45,7 +45,7 @@ PriceWise is a Django monolith organized in the MVT pattern (Model–View–Temp
 
 ### 1.3. Data Model
 
-<img width="1024" height="560" alt="PriceWise data model, Sprint 3" src="https://github.com/user-attachments/assets/7e064712-b566-42d2-82de-79197501fd76" />
+> TODO: diagram pending — being redone for this sprint.
 
 **Changes since Deliverable 2:**
 
