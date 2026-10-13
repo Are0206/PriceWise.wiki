@@ -67,7 +67,7 @@ _"Your whole list. The lowest total."_
 
 ### Color palette
 
-<img width="1058" height="357" alt="PriceWise color palette" src="https://github.com/user-attachments/assets/adad6083-8c85-43f5-9b9d-e369273f07c5" />
+<img width="1063" height="580" alt="image" src="https://github.com/user-attachments/assets/175d7f7b-42fe-4169-a388-54628b62d65f" />
 
 ### Main interfaces with the brand applied
 
