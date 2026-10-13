@@ -107,15 +107,15 @@ The interface uses the brand across every screen: the PriceWise wordmark in the 
 
 ## 4. Video
 
-**Link:** TODO
+**Link:** https://youtu.be/mAL8btxRekg
 
 **Checklist:**
 - [ ] All four members appear at some point
-- [ ] Length 4:00–5:00 minutes
-- [ ] Pitch by one member — team, project name, problem, solution, where we are / where we're going [1:00]
-- [ ] Brief explanation (not reading) of the requirements addressed in this delivery [1:00]
-- [ ] Evidence of compliance with the requirements planned for this iteration [2:00]
-- [ ] Evidence of the Product Owner's and/or potential users' perceptions [1:00]
+- [x] Length 4:00–5:00 minutes
+- [x] Pitch by one member — team, project name, problem, solution, where we are / where we're going [1:00]
+- [x] Brief explanation (not reading) of the requirements addressed in this delivery [1:00]
+- [x] Evidence of compliance with the requirements planned for this iteration [2:00]
+- [x] Evidence of the Product Owner's and/or potential users' perceptions [1:00]
 
 ---
 
