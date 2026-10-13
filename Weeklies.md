@@ -105,7 +105,7 @@
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | implemented both of the RFs (34, 35) for this sprint | Not really  | Work on the app UI and make it responsive |
-| Santiago Arellano |  |  |  |
+| Santiago Arellano | Keep working on my requirements | No  | Finish my requirements and deliverable |
 | Juan Jose Acevedo Otálvaro | Kept developing the Sprint 3 requirements | No | Finish the requirements and work on the deliverable |
 | David Santiago Duarte Niño | Implemented the requirement RF-32. | No.  | Start the development of requirement RF-33  |
 
@@ -115,7 +115,7 @@
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | Styled the app with the selected color palette, added responsiveness and header component to every view | No.  | start implementing the web scrapping requierments |
-| Santiago Arellano |  |  |  |
+| Santiago Arellano | Finished RF-36 and RF37 | No | Start planning Sprint 4 |
 | Juan Jose Acevedo Otálvaro | Finished the Sprint 3 requirements and worked on the deliverable | No | Present Sprint 3 in the Sprint Review |
 | David Santiago Duarte Niño | Finished both RF-32 and RF-33. | No. | Prepare the sprint 3 presentation.  |
 
