@@ -22,8 +22,8 @@
 > TODO: describe what changed, or state "No changes" if the deployment stayed the same.
 
 ### 1.2. Component Diagram
+<img width="1451" height="452" alt="Diagrama de componentes S3 drawio" src="https://github.com/user-attachments/assets/c1c4b5ba-d54e-4535-ace1-5d9e96ea6c2e" />
 
-> TODO: diagram pending — being redone for this sprint.
 
 **Architecture overview:**
 
@@ -45,7 +45,8 @@ PriceWise is a Django monolith organized in the MVT pattern (Model–View–Temp
 
 ### 1.3. Data Model
 
-> TODO: diagram pending — being redone for this sprint.
+<img width="1691" height="930" alt="Modelo de datos" src="https://github.com/user-attachments/assets/63c07a13-9711-49b4-9bdc-ec0f0b368c64" />
+
 
 **Changes since Deliverable 2:**
 
