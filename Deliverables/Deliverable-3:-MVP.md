@@ -40,7 +40,7 @@ PriceWise is a Django monolith organized in the MVT pattern (Model–View–Temp
 
 ### 1.3. Data Model
 
-<img width="1691" height="930" alt="Modelo de datos" src="https://github.com/user-attachments/assets/63c07a13-9711-49b4-9bdc-ec0f0b368c64" />
+<img width="100%" alt="Modelo de datos" src="https://github.com/user-attachments/assets/63c07a13-9711-49b4-9bdc-ec0f0b368c64" />
 
 
 **Changes since Deliverable 2:**
