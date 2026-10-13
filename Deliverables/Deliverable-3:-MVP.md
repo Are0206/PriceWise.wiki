@@ -17,7 +17,7 @@
 Added SupermaketReview and ProductReview models.
 
 ### 1.2. Component Diagram
-<img width="1451" height="452" alt="Diagrama de componentes S3 drawio" src="https://github.com/user-attachments/assets/c1c4b5ba-d54e-4535-ace1-5d9e96ea6c2e" />
+<img width="1451" height="452" alt="Diagrama de componentes S3 (1)" src="https://github.com/user-attachments/assets/f141d303-aab7-4a85-a8c8-f70c1d77da50" />
 
 
 **Architecture overview:**
