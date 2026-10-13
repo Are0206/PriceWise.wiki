@@ -14,7 +14,7 @@
 
 **Changes since Deliverable 2:**
 
-Added SupermaketReview and ProductReview models.
+The deployment stays the same: the whole system runs on a single host with the Django development server, and clients reach it over HTTP from a browser on a PC or a phone. The diagram now shows the three apps (`products`, `shopping_lists`, `accounts`) and the new `ProductReview` and `SupermarketReview` tables in the SQLite database.
 
 ### 1.2. Component Diagram
 <img width="100%" alt="diagrama_componentes_github_wiki" src="https://github.com/user-attachments/assets/82ddde99-9598-46a0-8264-065a6783e846" />
@@ -109,13 +109,16 @@ The interface uses the brand across every screen: the PriceWise wordmark in the 
 
 **Link:** https://youtu.be/mAL8btxRekg
 
-**Checklist:**
-- [ ] All four members appear at some point
-- [x] Length 4:00–5:00 minutes
-- [x] Pitch by one member — team, project name, problem, solution, where we are / where we're going [1:00]
-- [x] Brief explanation (not reading) of the requirements addressed in this delivery [1:00]
-- [x] Evidence of compliance with the requirements planned for this iteration [2:00]
-- [x] Evidence of the Product Owner's and/or potential users' perceptions [1:00]
+**Contents:**
+
+| Time | Part |
+|---|---|
+| 0:00 | Pitch: team, problem, solution, where we are and where we are going |
+| 1:01 | Juan Jose: RF-30 Review products, RF-31 Delete product reviews |
+| 1:50 | David: RF-32 View the cheapest product price, RF-33 View nutritional info |
+| 2:32 | Juan Diego: RF-34 Review supermarkets, RF-35 Delete supermarket reviews |
+| 3:24 | Santiago: RF-37 Duplicate shopping lists, RF-36 Change password |
+| 4:14 | Feedback from a potential user |
 
 ---
 
@@ -168,8 +171,8 @@ Backlog with acceptance criteria, tasks, status and responsible: see the GitHub 
 
 | ID | Requirement | Reason |
 |---|---|---|
-| RF-10 | Search for supermarkets by name | TODO |
-| RF-11 | Recommend the most cost-effective product (substitute within same category) | TODO |
+| RF-10 | Search for supermarkets by name | Moved out of scope during Sprint 1 planning |
+| RF-11 | Recommend the most cost-effective product (substitute within same category) | Moved out of scope during Sprint 1 planning |
 | RF-16 | Save shared shopping lists | Depends on RF-15 sharing between users |
 | RF-18 | Delete shared shopping lists | Depends on RF-15 sharing between users |
 
@@ -206,16 +209,14 @@ Backlog with acceptance criteria, tasks, status and responsible: see the GitHub 
 
 **Date:** Tuesday 2026-10-13, 11:15–11:35, room 20-311.
 
-| Part | Time | Who |
-|---|---|---|
-| Pitch | 1:30 | TODO: Juan Diego or Juan Jose (the two who have not pitched yet) |
-| Component diagram, highlighting the Sprint 3 components | 3:00 | TODO |
-| Demo: requirement → component → relevant code → working demo | 13:30 | Everyone, ~3:20 each |
-| Questions | 2:00 | Everyone |
+| Part | Time |
+|---|---|
+| Pitch | 1:30 |
+| Component diagram, highlighting the Sprint 3 components | 3:00 |
+| Demo: requirement → component → relevant code → working demo | 13:30 |
+| Questions | 2:00 |
 
 ### Pitch (1:30)
-
-_Successor of the Sprint 1 pitch in [[Tareas]]: same hook and problem, now told from what PriceWise already does. Spoken in Spanish._
 
 > Hace dos meses les preguntamos: ¿a quién no le ha pasado que compra un producto en un supermercado y días después lo encuentra igual, en otro lugar, mucho más barato? El problema sigue siendo el mismo: los precios están dispersos, cada supermercado tiene su propia página, y nadie compara una lista de compras completa a mano. Por eso terminamos pagando más de lo necesario.
 >
@@ -227,9 +228,9 @@ _Successor of the Sprint 1 pitch in [[Tareas]]: same hook and problem, now told 
 >
 > Lo que sigue: en el último sprint vamos a desplegar PriceWise para que cualquiera pueda usarlo desde su celular, en la misma tienda, antes de pagar.
 
-### Demo guide
+### Demo
 
-Suggested order follows the user journey: find a product → judge it → judge the store → reuse a list → manage the account.
+The demo follows the user journey: find a product → judge it → judge the store → reuse a list → manage the account.
 
 | Order | Member | Requirement | Component | Code | Demo steps |
 |---|---|---|---|---|---|
@@ -242,4 +243,3 @@ Suggested order follows the user journey: find a product → judge it → judge 
 | 4 | Santiago | RF-37 Duplicate shopping lists | `shopping_lists` | `duplicate_shopping_lists` in `shopping_lists/views.py` | Open a list → Duplicate → new "(copy)" list with the same items and the same cheapest supermarket |
 | 4 | Santiago | RF-36 Change password | `accounts` | `change_password` in `accounts/views.py` | Change password → stays logged in → log out and log in with the new password |
 
-**Before the review:** load the database with products, prices in at least two supermarkets, a couple of users with reviews, and one shopping list, so every step above has data to show.
