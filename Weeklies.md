@@ -107,7 +107,7 @@
 | Juan Diego Cortés | implemented both of the RFs (34, 35) for this sprint | Not really  | Work on the app UI and make it responsive |
 | Santiago Arellano |  |  |  |
 | Juan Jose Acevedo Otálvaro | Kept developing the Sprint 3 requirements | No | Finish the requirements and work on the deliverable |
-| David Santiago Duarte Niño |  |  |  |
+| David Santiago Duarte Niño | Implemented the requirement RF-32. | No.  | Start the development of requirement RF-33  |
 
 ### Weekly 13 ###
 
@@ -117,7 +117,7 @@
 | Juan Diego Cortés | Styled the app with the selected color palette, added responsiveness and header component to every view | No.  | start implementing the web scrapping requierments |
 | Santiago Arellano |  |  |  |
 | Juan Jose Acevedo Otálvaro | Finished the Sprint 3 requirements and worked on the deliverable | No | Present Sprint 3 in the Sprint Review |
-| David Santiago Duarte Niño |  |  |  |
+| David Santiago Duarte Niño | Finished both RF-32 and RF-33. | No. | Prepare the sprint 3 presentation.  |
 
 ### Meetings with the project managers ###
 
