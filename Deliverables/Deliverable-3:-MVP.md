@@ -69,27 +69,28 @@ _"Your whole list. The lowest total."_
 
 ### Main interfaces with the brand applied
 
-> TODO: add screenshots showing the logo, slogan and palette in the product.
+The interface uses the brand across every screen: the PriceWise wordmark in the header, the dark header bar, the cream background, and the green accent for prices, savings and primary actions.
 
-**Home / product catalog**
+**Home / product catalog** — category filter, price sorting and price range in the sidebar; product grid with the cheapest price
+![Home and product catalog](d3-01-home.png)
 
-> TODO: screenshot
+**Product detail** — cheapest price and supermarket (RF-32), nutritional info (RF-33), product reviews (RF-30, RF-31)
+![Product detail](d3-02-product-detail.png)
 
-**Product detail (cheapest price, nutritional info, reviews)**
+**Price comparison** — price of the product at every supermarket (RF-8)
+![Price comparison](d3-03-compare-prices.png)
 
-> TODO: screenshot
+**Shopping list detail** — cheapest supermarket for the whole list and estimated savings (RF-2, RF-3); edit, duplicate (RF-37), share and delete
+![Shopping list detail](d3-04-shopping-list.png)
 
-**Shopping list detail (cheapest supermarket and savings)**
+**Supermarkets** — list of supermarkets and supermarket detail with reviews (RF-34, RF-35)
+![Supermarkets](d3-05a-supermarkets.png)
+![Supermarket detail with reviews](d3-05-supermarket-detail.png)
 
-> TODO: screenshot
-
-**Supermarket detail (reviews)**
-
-> TODO: screenshot
-
-**Log in / Register**
-
-> TODO: screenshot
+**Log in / Register / Change password** (RF-29, RF-24, RF-36)
+![Log in](d3-06-login.png)
+![Register](d3-07-register.png)
+![Change password](d3-08-change-password.png)
 
 ---
 
@@ -192,13 +193,36 @@ Backlog with acceptance criteria, tasks, status and responsible: see the GitHub 
 
 ## 6. Sprint Review
 
-- **Date:** Tuesday 2026-10-13, 11:15–11:35, room 20-311.
-- **Pitch:** TODO (Juan Diego or Juan Jose).
-- **Demo:** each member shows requirement → component → relevant code → working demo.
+**Date:** Tuesday 2026-10-13, 11:15–11:35, room 20-311.
 
-| Member | Requirements |
-|---|---|
-| Juan Jose | RF-30, RF-31 |
-| Juan Diego | RF-34, RF-35 |
-| David | RF-32, RF-33 |
-| Santiago | RF-36, RF-37 |
+| Part | Time | Who |
+|---|---|---|
+| Pitch | 1:30 | TODO (Juan Diego or Juan Jose) |
+| Component diagram, highlighting the Sprint 3 components | 3:00 | TODO |
+| Demo: requirement → component → relevant code → working demo | 13:30 | Everyone, ~3:20 each |
+| Questions | 2:00 | Everyone |
+
+### Pitch (draft, 1:30)
+
+1. **Team and name:** "We are PriceWise: Juan Diego Cortés, Santiago Arellano, Juan Jose Acevedo and David Duarte."
+2. **Problem:** prices are scattered across supermarkets, each with its own site, so nobody compares a full shopping list and people end up paying more than they need to.
+3. **Solution:** PriceWise compares the whole list, not one product: you build your list and it tells you which supermarket is cheapest for all of it and how much you save.
+4. **Where we are:** Sprints 1 and 2 delivered search, filters, comparison, shopping lists, the cheapest supermarket, savings and accounts. In Sprint 3 we added product and supermarket reviews, the cheapest price, nutritional info, change password, duplicate lists and our brand identity: _"Your whole list. The lowest total."_
+5. **Where we are going:** Sprint 4 is deployment and the final product.
+
+### Demo guide
+
+Suggested order follows the user journey: find a product → judge it → judge the store → reuse a list → manage the account.
+
+| Order | Member | Requirement | Component | Code | Demo steps |
+|---|---|---|---|---|---|
+| 1 | David | RF-32 View the cheapest product price | `products` | `Product.get_cheapest_price()` in `products/models.py`; `view_product_details` and `index` in `products/views.py` | Home: cheapest price on each card → open a product: cheapest price and supermarket |
+| 1 | David | RF-33 View nutritional info | `products` | `Product.nutritional_info` in `products/models.py`; `product_detail.html` | Same product page: nutritional info section |
+| 2 | Juan Jose | RF-30 Review products | `products` + Django auth | `ProductReview` in `products/models.py`; `submit_review` in `products/views.py` | Logged out: "Log in to leave a review" → log in → rate and comment → submit again to show it updates instead of duplicating |
+| 2 | Juan Jose | RF-31 Delete product reviews | `products` + Django auth | `delete_review` in `products/views.py` (only the author's own review) | Delete my review → it disappears; other users' reviews stay |
+| 3 | Juan Diego | RF-34 Review supermarkets | `products` | `SupermarketReview` in `products/models.py`; `submit_supermarket_review` in `products/views.py` | Supermarkets → open one → rate and comment |
+| 3 | Juan Diego | RF-35 Delete supermarket reviews | `products` | `delete_supermarket_review` in `products/views.py` | Delete my supermarket review |
+| 4 | Santiago | RF-37 Duplicate shopping lists | `shopping_lists` | `duplicate_shopping_lists` in `shopping_lists/views.py` | Open a list → Duplicate → new "(copy)" list with the same items and the same cheapest supermarket |
+| 4 | Santiago | RF-36 Change password | `accounts` | `change_password` in `accounts/views.py` | Change password → stays logged in → log out and log in with the new password |
+
+**Before the review:** load the database with products, prices in at least two supermarkets, a couple of users with reviews, and one shopping list, so every step above has data to show.
