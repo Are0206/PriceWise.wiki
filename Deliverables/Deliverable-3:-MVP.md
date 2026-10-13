@@ -176,7 +176,7 @@ Backlog with acceptance criteria, tasks, status and responsible: see the GitHub 
 - Weekly meetings (Weekly 9 to 13 cover Sprint 3): see [Weeklies](Weeklies).
 - Meetings with the project managers: recurring Tuesday weekly in Teams; evidence at the end of [Weeklies](Weeklies).
 
-![Weekly meetings with the project managers scheduled in Teams](pm-meetings-teams.png)
+![Weekly meetings with the project managers scheduled in Teams](weekly-pm-meetings.png)
 
 ### 5.3. Retrospective
 

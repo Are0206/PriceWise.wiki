@@ -123,4 +123,4 @@
 
 Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Manjarres and Natalia Ceballos Posada) are scheduled in the Teams channel "PriceWise | Gestion del Proyecto": a recurring weekly meeting every Tuesday at 1:00 p.m. (scheduled 2026-09-01) and an extra Wednesday weekly on 2026-09-16.
 
-![Weekly meetings with the project managers scheduled in Teams](pm-meetings-teams.png)
+![Weekly meetings with the project managers scheduled in Teams](weekly-pm-meetings.png)
