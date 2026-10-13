@@ -10,16 +10,11 @@
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
-
-> TODO: diagram pending — being redone for this sprint.
-
-**Nodes and technologies:**
-
-> TODO: list each node with its technology and version (e.g. client browser; application server with Python 3.12+ / Django 6.0.7 / Pillow 12.3.0; SQLite database; media storage for product images).
+<img width="1024" height="725" alt="deployment-diagram" src="https://github.com/user-attachments/assets/bff2a51e-9cad-4532-8c64-2a73da0accde" />
 
 **Changes since Deliverable 2:**
 
-> TODO: describe what changed, or state "No changes" if the deployment stayed the same.
+Added SupermaketReview and ProductReview models.
 
 ### 1.2. Component Diagram
 <img width="1451" height="452" alt="Diagrama de componentes S3 drawio" src="https://github.com/user-attachments/assets/c1c4b5ba-d54e-4535-ace1-5d9e96ea6c2e" />
