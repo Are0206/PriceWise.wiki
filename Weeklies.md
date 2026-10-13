@@ -104,7 +104,7 @@
 **Scrum Master:** Santiago Arellano
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
-| Juan Diego Cortés |  |  |  |
+| Juan Diego Cortés | implemented both of the RFs (34, 35) for this sprint | Not really  | Work on the app UI and make it responsive |
 | Santiago Arellano |  |  |  |
 | Juan Jose Acevedo Otálvaro | Kept developing the Sprint 3 requirements | No | Finish the requirements and work on the deliverable |
 | David Santiago Duarte Niño |  |  |  |
@@ -114,7 +114,7 @@
 **Scrum Master:** Santiago Arellano
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
-| Juan Diego Cortés |  |  |  |
+| Juan Diego Cortés | Styled the app with the selected color palette, added responsiveness and header component to every view | No.  | start implementing the web scrapping requierments |
 | Santiago Arellano |  |  |  |
 | Juan Jose Acevedo Otálvaro | Finished the Sprint 3 requirements and worked on the deliverable | No | Present Sprint 3 in the Sprint Review |
 | David Santiago Duarte Niño |  |  |  |
