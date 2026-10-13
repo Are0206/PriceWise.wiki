@@ -17,8 +17,7 @@
 Added SupermaketReview and ProductReview models.
 
 ### 1.2. Component Diagram
-<img src="diagrama_componentes_github_wiki.png" width="100%" alt="Diagrama de componentes Sprint 3">
-
+![Diagrama de componentes — Sprint 3](diagrama_componentes_github_wiki.png)
 
 
 **Architecture overview:**
