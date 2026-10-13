@@ -36,7 +36,11 @@ PriceWise is a Django monolith organized in the MVT pattern (Model–View–Temp
 
 **Changes since Deliverable 2:**
 
-> TODO: confirm against the diagram. From the code: product reviews (RF-30/31) and supermarket reviews (RF-34/35) in `products`; cheapest price (RF-32) and nutritional info (RF-33) in `products`; change password (RF-36) in `accounts`; duplicate shopping lists (RF-37) in `shopping_lists`; supermarket list and detail views; shared header component in `pricewise`.
+New interfaces added in Sprint 3:
+
+- **Products:** RF-30 Review products, RF-31 Delete product reviews, RF-32 View the cheapest product price, RF-33 View nutritional info, RF-34 Review supermarkets, RF-35 Delete supermarket reviews. Reviews depend on the logged-in user (RF-29).
+- **Accounts:** RF-36 Change password.
+- **Shopping_lists:** RF-37 Duplicate shopping lists.
 
 ### 1.3. Data Model
 
@@ -45,7 +49,9 @@ PriceWise is a Django monolith organized in the MVT pattern (Model–View–Temp
 
 **Changes since Deliverable 2:**
 
-> TODO: confirm against the diagram. From the code: new `ProductReview` table (user, product, rating 1–5, comment, created_at; unique per user and product); new `SupermarketReview` table (user, supermarket, rating 1–5, comment, created_at; unique per user and supermarket); new `nutritional_info` field on `Product`.
+- New table `ProductReview`: user (FK), product (FK), rating (1–5), comment, created_at. One review per user and product.
+- New table `SupermarketReview`: user (FK), supermarket (FK), rating (1–5), comment, created_at. One review per user and supermarket.
+- New field `nutritional_info` on `Product` (RF-33).
 
 ---
 
