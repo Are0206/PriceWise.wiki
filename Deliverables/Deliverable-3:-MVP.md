@@ -184,15 +184,21 @@ Backlog with acceptance criteria, tasks, status and responsible: see the GitHub 
 
 #### What should we continue doing?
 
-- TODO
+- One branch and one pull request per requirement, merged into `develop`.
+- Writing tests together with the feature (product reviews came with their own tests).
+- Splitting the sprint evenly: two requirements per member.
 
 #### What should we start doing?
 
-- TODO
+- Running the tests before merging: twice this sprint `develop` ended up with failing tests after a rename (`Review` → `ProductReview`) and after translating texts.
+- Telling the team before adding or renaming models, to avoid migration conflicts like the one we had to merge on 2026-10-10.
+- Keeping sample data (products, prices, supermarkets) in the repository so everyone can run the app with data.
 
 #### What should we stop doing?
 
-- TODO
+- Leaving the deliverable, the diagrams and the weeklies for the last day.
+- Mixing English and Spanish in the interface.
+- Letting `main` fall behind `develop` until the end of the sprint.
 
 ---
 
