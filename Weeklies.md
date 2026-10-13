@@ -118,3 +118,9 @@
 | Santiago Arellano |  |  |  |
 | Juan Jose Acevedo Otálvaro | Finished the Sprint 3 requirements and worked on the deliverable | No | Present Sprint 3 in the Sprint Review |
 | David Santiago Duarte Niño |  |  |  |
+
+### Meetings with the project managers ###
+
+Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Manjarres and Natalia Ceballos Posada) are scheduled in the Teams channel "PriceWise | Gestion del Proyecto": a recurring weekly meeting every Tuesday at 1:00 p.m. (scheduled 2026-09-01) and an extra Wednesday weekly on 2026-09-16.
+
+![Weekly meetings with the project managers scheduled in Teams](pm-meetings-teams.png)
