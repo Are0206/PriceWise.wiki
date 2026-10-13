@@ -17,7 +17,7 @@
 Added SupermaketReview and ProductReview models.
 
 ### 1.2. Component Diagram
-<img width="2820" height="904" alt="diagrama_componentes_github_wiki" src="https://github.com/user-attachments/assets/82ddde99-9598-46a0-8264-065a6783e846" />
+<img width="100%" height="904" alt="diagrama_componentes_github_wiki" src="https://github.com/user-attachments/assets/82ddde99-9598-46a0-8264-065a6783e846" />
 
 
 **Architecture overview:**
