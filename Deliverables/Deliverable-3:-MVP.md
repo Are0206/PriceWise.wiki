@@ -197,18 +197,24 @@ Backlog with acceptance criteria, tasks, status and responsible: see the GitHub 
 
 | Part | Time | Who |
 |---|---|---|
-| Pitch | 1:30 | TODO (Juan Diego or Juan Jose) |
+| Pitch | 1:30 | TODO: Juan Diego or Juan Jose (the two who have not pitched yet) |
 | Component diagram, highlighting the Sprint 3 components | 3:00 | TODO |
 | Demo: requirement → component → relevant code → working demo | 13:30 | Everyone, ~3:20 each |
 | Questions | 2:00 | Everyone |
 
-### Pitch (draft, 1:30)
+### Pitch (1:30)
 
-1. **Team and name:** "We are PriceWise: Juan Diego Cortés, Santiago Arellano, Juan Jose Acevedo and David Duarte."
-2. **Problem:** prices are scattered across supermarkets, each with its own site, so nobody compares a full shopping list and people end up paying more than they need to.
-3. **Solution:** PriceWise compares the whole list, not one product: you build your list and it tells you which supermarket is cheapest for all of it and how much you save.
-4. **Where we are:** Sprints 1 and 2 delivered search, filters, comparison, shopping lists, the cheapest supermarket, savings and accounts. In Sprint 3 we added product and supermarket reviews, the cheapest price, nutritional info, change password, duplicate lists and our brand identity: _"Your whole list. The lowest total."_
-5. **Where we are going:** Sprint 4 is deployment and the final product.
+_Successor of the Sprint 1 pitch in [[Tareas]]: same hook and problem, now told from what PriceWise already does. Spoken in Spanish._
+
+> Hace dos meses les preguntamos: ¿a quién no le ha pasado que compra un producto en un supermercado y días después lo encuentra igual, en otro lugar, mucho más barato? El problema sigue siendo el mismo: los precios están dispersos, cada supermercado tiene su propia página, y nadie compara una lista de compras completa a mano. Por eso terminamos pagando más de lo necesario.
+>
+> Somos Juan Diego Cortés, Santiago Arellano, nuestro Scrum Master en este sprint, Juan José Acevedo y David Duarte, y esto es **PriceWise**: _"Your whole list. The lowest total."_
+>
+> Hoy PriceWise ya no es una idea, es un producto que funciona. Buscas productos por nombre o supermercado, los filtras por categoría y rango de precio, armas tu lista, y PriceWise te dice en qué supermercado te sale más barata toda la compra y cuánto te ahorras frente al más caro.
+>
+> En este sprint dimos el paso de comparar a decidir con confianza. Ahora ves el precio más barato de cada producto apenas lo abres, su información nutricional, y lo que otros compradores opinan de los productos y de los supermercados, porque el precio no es lo único que importa. Además, puedes duplicar una lista para no armarla desde cero cada semana, cambiar tu contraseña, y PriceWise ya tiene su propia identidad de marca.
+>
+> Lo que sigue: en el último sprint vamos a desplegar PriceWise para que cualquiera pueda usarlo desde su celular, en la misma tienda, antes de pagar.
 
 ### Demo guide
 
