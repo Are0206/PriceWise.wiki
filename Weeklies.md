@@ -99,3 +99,22 @@
 | Juan Jose Acevedo Otálvaro | Worked on this sprint's deliverable | No | Try to conclude Sprint 3 |
 | David Santiago Duarte Niño | We designed the business logo and slogan. | None. | Start the development of sprint 3 requirements and meet up with my colleagues. |
 
+### Weekly 12 ###
+
+**Scrum Master:** Santiago Arellano
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés |  |  |  |
+| Santiago Arellano |  |  |  |
+| Juan Jose Acevedo Otálvaro | Kept developing the Sprint 3 requirements | No | Finish the requirements and work on the deliverable |
+| David Santiago Duarte Niño |  |  |  |
+
+### Weekly 13 ###
+
+**Scrum Master:** Santiago Arellano
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés |  |  |  |
+| Santiago Arellano |  |  |  |
+| Juan Jose Acevedo Otálvaro | Finished the Sprint 3 requirements and worked on the deliverable | No | Present Sprint 3 in the Sprint Review |
+| David Santiago Duarte Niño |  |  |  |
