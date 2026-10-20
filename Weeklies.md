@@ -124,3 +124,13 @@
 Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Manjarres and Natalia Ceballos Posada) are scheduled in the Teams channel "PriceWise | Gestion del Proyecto": a recurring weekly meeting every Tuesday at 1:00 p.m. (scheduled 2026-09-01) and an extra Wednesday weekly on 2026-09-16.
 
 ![Weekly meetings with the project managers scheduled in Teams](weekly-pm-meetings.png)
+
+### Weekly 14 ###
+
+**Scrum Master:** Juan José Acevedo Otálvaro
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | Last week we decided the requierements for sprint 4 | Some inconsistencies in the requirements defined prevoiusly bur already resolved | Start implementing the real time data recolection of products |
+| Santiago Arellano | | | |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
