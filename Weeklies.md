@@ -131,6 +131,16 @@ Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Ma
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | Last week we decided the requierements for sprint 4 | Some inconsistencies in the requirements defined prevoiusly bur already resolved | Start implementing the real time data recolection of products |
-| Santiago Arellano | | | |
+| Santiago Arellano | We started planning this sprint's requirements and did corrections of Sprint 3 | Inconsistencies with previous requirements | Start the development |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
+
+### Weekly 15 ###
+
+**Scrum Master:** Juan José Acevedo Otálvaro
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés |  |  |  |
+| Santiago Arellano | I completed RF-44 supermarket adresses. | I need that my mate's requirements to be done to start RF-45 | Hopefully complete RF-45 and start with the final deliverable |
 | Juan Jose Acevedo Otálvaro | | | |
 | David Santiago Duarte Niño | | | |
