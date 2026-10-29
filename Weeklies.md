@@ -140,7 +140,7 @@ Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Ma
 **Scrum Master:** Juan José Acevedo Otálvaro
 | Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
-| Juan Diego Cortés |  |  |  |
+| Juan Diego Cortés | Worked on the RF-38 Get products and prices from API | The APIcreator hadn't provide the API key yet| Complete RF-38 and RF-39 Validate and normalizate API data |
 | Santiago Arellano | I completed RF-44 supermarket adresses. | I need that my mate's requirements to be done to start RF-45 | Hopefully complete RF-45 and start with the final deliverable |
 | Juan Jose Acevedo Otálvaro | | | |
 | David Santiago Duarte Niño | | | |
