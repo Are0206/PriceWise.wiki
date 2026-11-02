@@ -45,7 +45,7 @@ PriceWise is a Django 6 monolith (Python, SQLite) organized in apps: `products`,
 | 1 | MVP: lists, search, comparison, cheapest supermarket, savings | [[Deliverable 1|Deliverable-1:-Project-Definition-and-Software-Requirements-Specification]] |
 | 2 | Filters, sorting, sharing, favorites, register and log in | [[Deliverable 2|Deliverable-2:-Solution-design---Functionality-preview]] |
 | 3 | Reviews, cheapest price, nutritional info, change password, duplicate lists, brand identity | [[Deliverable 3|Deliverable-3:-MVP]] |
-| 4 | Deployment and final product | Pending |
+| 4 | Los Precios API data, price history, analytics, favorites list, Wrapped | [[Deliverable 4|Deliverable-4:-PMV---Documentation]] |
 
 We work in Scrum, with a rotating Scrum Master each sprint. Our weekly meetings, including the follow-ups with the project managers, are recorded in [[Weeklies]]; the retrospectives and the pitch draft are in [[Tareas]]; class activities such as the brand identity and the UX evaluation are in [[Activities]].
 
