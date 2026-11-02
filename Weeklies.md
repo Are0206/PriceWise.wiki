@@ -132,7 +132,7 @@ Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Ma
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | Last week we decided the requierements for sprint 4 | Some inconsistencies in the requirements defined prevoiusly bur already resolved | Start implementing the real time data recolection of products |
 | Santiago Arellano | We started planning this sprint's requirements and did corrections of Sprint 3 | Inconsistencies with previous requirements | Start the development |
-| Juan Jose Acevedo Otálvaro | | | |
+| Juan Jose Acevedo Otálvaro | We planned Sprint 4 | Applying the corrections mentioned in the Sprint 3 delivery feedback | Start developing the Sprint 4 requirements |
 | David Santiago Duarte Niño | | | |
 
 ### Weekly 15 ###
@@ -142,5 +142,5 @@ Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Ma
 |--------|---------------------------------------|---------------------------------------|--------------------------------------|
 | Juan Diego Cortés | Worked on the RF-38 Get products and prices from API | The APIcreator hadn't provide the API key yet| Complete RF-38 and RF-39 Validate and normalizate API data |
 | Santiago Arellano | I completed RF-44 supermarket adresses. | I need that my mate's requirements to be done to start RF-45 | Hopefully complete RF-45 and start with the final deliverable |
-| Juan Jose Acevedo Otálvaro | | | |
+| Juan Jose Acevedo Otálvaro | Worked on my Sprint 4 requirements (RF-40 and RF-41) | No | Present Sprint 4 in the Sprint Review |
 | David Santiago Duarte Niño | | | |
