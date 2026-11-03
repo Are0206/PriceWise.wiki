@@ -171,7 +171,7 @@ gha --> repo : pull request with updated data
 
 UML component diagram:
 
-<img width="100%" alt="DIagrama de componenetes drawio" src="https://github.com/user-attachments/assets/1ec4d71a-49ea-42d3-a96d-4d3c282a6322" />
+<img width="100%" alt="componennetes drawio" src="https://github.com/user-attachments/assets/9657fba3-d431-4514-8856-b633f63e8798" />
 
 | Component | Responsibility | Requirements | Depends on |
 |---|---|---|---|
