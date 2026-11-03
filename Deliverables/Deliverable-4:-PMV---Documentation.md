@@ -300,6 +300,9 @@ erDiagram
 
 ## 3. Usability analysis
 
+**Validation with potential users.** Four family members of the team used the application the way a regular shopper would, without a script: browsing and searching the catalog, comparing prices and building shopping lists. Afterwards each one gave a review of their experience.
+
+The table combines what came out of those reviews with the Sprint 3 UX self-evaluation, the feedback on the Sprint 3 video and the Sprint 4 UX/accessibility audit (`docs/audit/COMPREHENSIVE_AUDIT.md`).
 
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
 |---|---|---|
