@@ -340,7 +340,7 @@ python manage.py sync_losprecios
 
 ## 5. Executive Project Infographic
 
-<img width="1240" height="1754" alt="image" src="https://github.com/user-attachments/assets/c1f9028d-7115-4e3c-b666-fc64e1e654aa" />
+<img height="100%" alt="image" src="https://github.com/user-attachments/assets/c1f9028d-7115-4e3c-b666-fc64e1e654aa" />
 
 ---
 
