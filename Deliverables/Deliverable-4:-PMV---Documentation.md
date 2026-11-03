@@ -300,7 +300,6 @@ erDiagram
 
 ## 3. Usability analysis
 
-> **TODO (team):** add the sessions with potential users (who, how many, tasks given). The rows below come from the Sprint 3 UX self-evaluation, the feedback in the Sprint 3 video and the Sprint 4 UX/accessibility audit (`docs/audit/COMPREHENSIVE_AUDIT.md`).
 
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
 |---|---|---|
