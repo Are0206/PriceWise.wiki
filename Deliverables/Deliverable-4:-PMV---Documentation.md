@@ -17,7 +17,7 @@
 | Target group | Grocery shoppers who want to save time and money by comparing supermarket prices. | Achieved | No technical knowledge is needed: search, filters and lists work without an account, and the layout works on phones. Registered users also get favorites, reviews, price-drop alerts and the savings Wrapped. |
 | Needs | Problems: scattered prices, comparing takes time, shoppers overspend. Benefits: save time, reduce expenses, make informed decisions. | Achieved | Scattered prices: one catalog and one search. Time: the shopping list computes the total at every supermarket at once (RF-2). Overspending: estimated savings against the most expensive supermarket (RF-3), price history, and favorite price-drop alerts. Informed decisions: supermarket statistics (RF-42), category analysis (RF-45), reviews and nutritional info. |
 | Product | 21 features prioritized with MoSCoW (registration, search, comparison, lists, recommendation, filters, sorting, offer notifications, savings, nutrition, reviews, sharing, favorites; in-app purchases as Won't). | Mostly achieved (20 of 21) | Every Must and Should feature is implemented except "Search supermarkets" (RF-10, postponed: with only 4 supermarkets a list is enough). "Offer notifications" is partly covered by price-drop alerts on favorites (shown in the app, not pushed). In-app purchases stay out of scope by design. See 1.3. |
-| Business goals | Centralize price information; help users reduce shopping costs; simplify price comparison; build a reliable, easy-to-use platform. | Achieved | Centralized: automatic import from the Los Precios API instead of manual entry. Reduce costs: savings per list and the Wrapped summary across lists. Simplify: one list, one answer ("buy everything here"). Reliable: 167 automated tests running in GitHub Actions on every push, production settings validated with `manage.py check --deploy`, and a full technical audit (`docs/audit/`). |
+| Business goals | Centralize price information; help users reduce shopping costs; simplify price comparison; build a reliable, easy-to-use platform. | Achieved | Centralized: automatic import from the Los Precios API instead of manual entry. Reduce costs: savings per list and the Wrapped summary across lists. Simplify: one list, one answer ("buy everything here"). Reliable: 168 automated tests running in GitHub Actions on every push, production settings validated with `manage.py check --deploy`, and a full technical audit (`docs/audit/`). |
 
 ### 1.2. Data Analytics Requirement Validation
 
@@ -94,9 +94,13 @@ Identifiers follow the GitHub issues, which are the team's backlog. Requirements
 
 <img width="1916" height="867" alt="image" src="https://github.com/user-attachments/assets/defac614-f828-447b-9432-50755fc22c05" />
 
-The project is ready for production configuration: `DJANGO_ENV=production` forces `DEBUG=False`, requires a secret key and allowed hosts, enables HTTPS redirects, HSTS and secure cookies, and serves static files from `STATIC_ROOT` (`collectstatic`). `python manage.py check --deploy` passes with the production variables. The variables are documented in the README.
+The application runs on an AWS EC2 instance with the production profile: `DJANGO_ENV=production` forces `DEBUG=False` and requires a secret key and the allowed hosts, so the site shows the branded 404/500 pages instead of debug information. The variables are documented in the README.
 
-If the app is not public at review time, alternative evidence: the green GitHub Actions run on `main`, the `check --deploy` output, and the local run on `http://127.0.0.1:8000/`.
+**Deployment limitations**
+- **HTTP only.** The instance has no domain or TLS certificate, so the site is served over plain HTTP. The HTTPS redirect, HSTS and secure cookies are turned off with `DJANGO_SECURE_SSL_REDIRECT=false` and `DJANGO_SECURE_COOKIES=false` (PR #124); with them on, browsers dropped the CSRF cookie and every form failed. Passwords and sessions travel unencrypted, which is acceptable for the course demo but not for real users. On a host with HTTPS both settings stay at their secure defaults.
+- **Development web server.** The app runs with Django's `runserver`. A production setup would use Gunicorn behind Nginx.
+- **Changing IP address.** The instance has no Elastic IP, so the public address changes when it is restarted (it moved from `13.222.170.184` to `184.195.41.59`). After a restart, `DJANGO_ALLOWED_HOSTS` and `DJANGO_CSRF_TRUSTED_ORIGINS` must be updated.
+- **SQLite on the instance.** Data lives in a file on the server, so it does not scale to concurrent writes (see section 6).
 
 ---
 
@@ -123,14 +127,15 @@ node "Client device (PC / smartphone)" <<device>> {
   }
 }
 
-node "Application server" <<device>> {
-  node "Python 3.14" <<execution environment>> {
+node "AWS EC2 instance (Linux)" <<device>> {
+  node "Python 3.12" <<execution environment>> {
     node "Django 6.0.8" <<framework>> {
       component "products" as products
       component "shopping_lists" as lists
       component "accounts" as accounts
       component "Django admin" as admin
       component "sync_losprecios\n(management command)" as sync
+      component "Development server\n(runserver, port 80)" as web
     }
     artifact "Pillow 13.0.0" as pillow
     artifact "requests 2.34.2" as requests
@@ -146,9 +151,10 @@ node "GitHub" <<cloud>> {
   component "GitHub Actions\n(CI tests, Sync Los Precios)" as gha
 }
 
-front --> products : HTTP/HTTPS
-front --> lists : HTTP/HTTPS
-front --> accounts : HTTP/HTTPS
+front --> web : HTTP
+web --> products
+web --> lists
+web --> accounts
 products --> db : Django ORM
 lists --> db : Django ORM
 accounts --> db : Django ORM
@@ -163,7 +169,7 @@ gha --> repo : pull request with updated data
 </details>
 
 - **Client device** (PC or phone): any modern web browser, HTML5 + CSS3 + JavaScript (vanilla), GSAP 3 from a CDN.
-- **Application server**: Python 3.14, Django 6.0.8 (MVT), Pillow 13.0.0, requests 2.34.2. Apps `products`, `shopping_lists`, `accounts` and the Django admin. Communicates with the client over HTTP/HTTPS.
+- **AWS EC2 instance** (Linux): Python 3.12, Django 6.0.8 (MVT) served by the Django development server on port 80, Pillow 13.0.0, requests 2.34.2. Apps `products`, `shopping_lists`, `accounts` and the Django admin. Communicates with the client over HTTP. (The CI pipeline tests on Python 3.14.)
 - **Database**: SQLite 3 file (`db.sqlite3`) on the same server, accessed through the Django ORM.
 - **External service**: Los Precios API (`losprecios.co`, HTTPS + JSON, API key). Consumed by the `sync_losprecios` management command.
 - **GitHub**: source repository and GitHub Actions (CI with the test suite on every push; manual "Sync Los Precios" workflow that imports fresh data and opens a pull request).
@@ -314,7 +320,7 @@ erDiagram
 
 - Repository: https://github.com/Are0206/PriceWise (branches: `main` stable, `develop` integration, one feature branch and PR per requirement).
 - Commits from all four members; each commit and PR names the requirement it develops (for example branch `RF-40-store-api-data`, commit "test: RF-40 pipeline pagination, ...", PR "Closes #96").
-- CI: GitHub Actions runs the 167 tests on every push and pull request.
+- CI: GitHub Actions runs the 168 tests on every push and pull request.
 
 **Libraries** (`requirements.txt`): Django 6.0.8, Pillow 13.0.0, requests 2.34.2.
 
