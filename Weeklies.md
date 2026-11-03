@@ -144,3 +144,13 @@ Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Ma
 | Santiago Arellano | I completed RF-44 supermarket adresses. | I need that my mate's requirements to be done to start RF-45 | Hopefully complete RF-45 and start with the final deliverable |
 | Juan Jose Acevedo Otálvaro | Worked on my Sprint 4 requirements (RF-40 and RF-41) | No | Present Sprint 4 in the Sprint Review |
 | David Santiago Duarte Niño | Worked on RF-42 and RF-43 requirements. | Issues developing RF-43. It is a requirement similar to another one. | Present the final implementation. |
+
+### Weekly 15 ###
+
+**Scrum Master:** Juan José Acevedo Otálvaro
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | Completed The api integration and normalization (RF-38-39) and deployed the app on aws| Not really | Rest |
+| Santiago Arellano | | | |
+| Juan Jose Acevedo Otálvaro | | | |
+| David Santiago Duarte Niño | | | |
