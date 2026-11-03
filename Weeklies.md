@@ -154,3 +154,13 @@ Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Ma
 | Santiago Arellano | Completed RF-45: category price analisis for shopping lists, then worked on Sprint 4 deliverable and finished the project. | No problems | Nothing, Pricewise creation has finished  |
 | Juan Jose Acevedo Otálvaro | Completed RF-40, RF-41 and the Savings Wrapped (RF-46), fixed the CSRF error that blocked sign-up on the AWS deployment, and drafted Deliverable 4 | The deployed app rejected every form because the site runs over HTTP; solved with the `DJANGO_SECURE_COOKIES` setting (PR #124) | Present Sprint 4 in the Sprint Review |
 | David Santiago Duarte Niño | Finished the sprint #4 and deliverable | No. | Work in other projects. |
+
+### Weekly 17 ###
+
+**Scrum Master:** Juan José Acevedo Otálvaro
+| Member | What work did you complete last week? | Are you facing any problem or issues? | What have you planned for this week? |
+|--------|---------------------------------------|---------------------------------------|--------------------------------------|
+| Juan Diego Cortés | | | |
+| Santiago Arellano | | | |
+| Juan Jose Acevedo Otálvaro | We prepared all of Deliverable 4 and finished polishing the Sprint 4 requirements | No | Present Sprint 4 in the Sprint Review |
+| David Santiago Duarte Niño | | | |
