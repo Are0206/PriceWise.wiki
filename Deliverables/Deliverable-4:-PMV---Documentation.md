@@ -88,10 +88,11 @@ Identifiers follow the GitHub issues, which are the team's backlog. Requirements
 
 ### 1.4. Deployment Validation
 
-> **TODO (team):** fill in once the app is deployed.
-> - Deployment URL: `https://...`
-> - Screenshot of the deployed home page.
-> - Limitations of the hosting plan (sleep after inactivity, storage, etc.).
+- Deployment URL: `http://184.195.41.59`
+
+- Screenshot of the deployed home page:
+
+<img width="1916" height="867" alt="image" src="https://github.com/user-attachments/assets/defac614-f828-447b-9432-50755fc22c05" />
 
 The project is ready for production configuration: `DJANGO_ENV=production` forces `DEBUG=False`, requires a secret key and allowed hosts, enables HTTPS redirects, HSTS and secure cookies, and serves static files from `STATIC_ROOT` (`collectstatic`). `python manage.py check --deploy` passes with the production variables. The variables are documented in the README.
 
@@ -340,7 +341,8 @@ python manage.py sync_losprecios
 
 ## 5. Executive Project Infographic
 
-<img height="100%" alt="image" src="https://github.com/user-attachments/assets/c1f9028d-7115-4e3c-b666-fc64e1e654aa" />
+<img width="2480" height="3508" alt="image" src="https://github.com/user-attachments/assets/a74a9af2-d5fb-4769-abfc-9e3c40a0f017" />
+
 
 ---
 
@@ -399,7 +401,8 @@ Sprints 1–3: see the tables in [[Deliverable 3|Deliverable-3:-MVP]].
 
 Weeklies 1–15 and the follow-up meetings with the project managers are in [[Weeklies]].
 
-> **TODO (team):** Weekly 16 and David's rows in Weeklies 14–15.
+<img width="1280" height="727" alt="image" src="https://github.com/user-attachments/assets/1a9dea47-df03-4240-951e-3e4195d8c322" />
+
 
 ### 7.3. Retrospective (Sprint 4)
 
