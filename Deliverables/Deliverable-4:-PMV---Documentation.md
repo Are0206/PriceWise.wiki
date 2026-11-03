@@ -419,15 +419,7 @@ python manage.py sync_losprecios
 
 ## 5. Executive Project Infographic
 
-> **TODO:** one-page image. Content:
-
-1. **Project overview:** PriceWise — "Your whole list. The lowest total." Team #5: Juan Diego Cortés, Santiago Arellano Lopez, Juan José Acevedo Otálvaro, David Santiago Duarte Niño. Project managers: Eduardo Andrés Piñeros Manjarres, Natalia Ceballos Posada.
-2. **Problem (≤50 words):** Grocery prices are scattered across supermarket websites. Comparing one product is tedious; comparing a whole shopping list across stores is something almost nobody does, so shoppers pay more than they need to.
-3. **Solution (≤100 words):** PriceWise is a web app that gathers real prices from Carulla, D1, Jumbo and Éxito through the Los Precios API. Users search and filter over 5,000 products, build a shopping list, and PriceWise tells them which supermarket gives the lowest total and how much they save. It also tracks price history, alerts when a favorite gets cheaper, compares supermarkets with statistics, and sums up the savings across all lists in a "Wrapped".
-4. **System snapshot:** home/catalog + shopping list with recommendation + Wrapped.
-5. **Features:** search and filters · price comparison · shopping lists · cheapest supermarket and savings · favorites and price alerts · reviews · supermarket statistics, addresses and hours · API import with price history · Wrapped.
-6. **Stack:** Python 3.14, Django 6, SQLite, HTML/CSS/JS, GSAP, Los Precios API, GitHub + GitHub Actions.
-7. **Links:** repository https://github.com/Are0206/PriceWise · deployed app (TODO).
+<img width="1240" height="1754" alt="image" src="https://github.com/user-attachments/assets/c1f9028d-7115-4e3c-b666-fc64e1e654aa" />
 
 ---
 
@@ -489,8 +481,6 @@ Weeklies 1–15 and the follow-up meetings with the project managers are in [[We
 > **TODO (team):** Weekly 16 and David's rows in Weeklies 14–15.
 
 ### 7.3. Retrospective (Sprint 4)
-
-> **Draft — the team should confirm or edit these points after the Sprint Review.**
 
 **What should we continue doing?**
 - One branch and one PR per requirement, merged into `develop` first and promoted to `main` as a separate step. This sprint `main` and `develop` stayed in sync.
