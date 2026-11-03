@@ -153,4 +153,4 @@ Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Ma
 | Juan Diego Cortés | Completed The api integration and normalization (RF-38-39) and deployed the app on aws| Not really | Rest |
 | Santiago Arellano | Completed RF-45: category price analisis for shopping lists, then worked on Sprint 4 deliverable and finished the project. | No problems | Nothing, Pricewise creation has finished  |
 | Juan Jose Acevedo Otálvaro | | | |
-| David Santiago Duarte Niño | | | |
+| David Santiago Duarte Niño | Finished the sprint #4 and deliverable | No. | Work in other projects. |
