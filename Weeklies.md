@@ -143,4 +143,4 @@ Weekly follow-up meetings with our project managers (Eduardo Andrés Piñeros Ma
 | Juan Diego Cortés | Worked on the RF-38 Get products and prices from API | The APIcreator hadn't provide the API key yet| Complete RF-38 and RF-39 Validate and normalizate API data |
 | Santiago Arellano | I completed RF-44 supermarket adresses. | I need that my mate's requirements to be done to start RF-45 | Hopefully complete RF-45 and start with the final deliverable |
 | Juan Jose Acevedo Otálvaro | Worked on my Sprint 4 requirements (RF-40 and RF-41) | No | Present Sprint 4 in the Sprint Review |
-| David Santiago Duarte Niño | Worked on RF-42 and RF-43 requirements. | A colleague completed some of my requirements while working on his own (the requirements were very similar). | Present the final implementation. |
+| David Santiago Duarte Niño | Worked on RF-42 and RF-43 requirements. | Issues developing RF-43. It is a requirement similar to another one. | Present the final implementation. |
