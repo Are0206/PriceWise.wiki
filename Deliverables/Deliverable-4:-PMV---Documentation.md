@@ -105,7 +105,8 @@ If the app is not public at review time, alternative evidence: the green GitHub 
 
 UML deployment diagram:
 
-> **TODO:** render this PlantUML source to PNG and replace this note with the image.
+<img width="100%" alt="deployment_pricewise4" src="https://github.com/user-attachments/assets/0350a073-8726-49e7-9786-020a535d96e0" />
+
 
 <details><summary>PlantUML source</summary>
 
